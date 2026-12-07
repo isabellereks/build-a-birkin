@@ -1,0 +1,406 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-05T05:23:53+00:00",
+  "title": "Design System: Build a Birkin",
+  "extensions": {
+    "colorMeta": {
+      "stock": {
+        "role": "neutral",
+        "displayName": "Coated Stock",
+        "canonical": "#f6f3ee",
+        "tonalRamp": [
+          "oklch(15% 0.001 81)",
+          "oklch(26% 0.002 81)",
+          "oklch(38% 0.003 81)",
+          "oklch(49% 0.004 81)",
+          "oklch(61% 0.004 81)",
+          "oklch(72% 0.005 81)",
+          "oklch(84% 0.006 81)",
+          "oklch(95% 0.007 81)"
+        ]
+      },
+      "stock-deep": {
+        "role": "neutral",
+        "displayName": "Deep Stock",
+        "canonical": "#efebe4",
+        "tonalRamp": [
+          "oklch(15% 0.001 82)",
+          "oklch(26% 0.003 82)",
+          "oklch(38% 0.004 82)",
+          "oklch(49% 0.005 82)",
+          "oklch(61% 0.007 82)",
+          "oklch(72% 0.008 82)",
+          "oklch(84% 0.009 82)",
+          "oklch(95% 0.010 82)"
+        ]
+      },
+      "seamless": {
+        "role": "neutral",
+        "displayName": "Studio Seamless",
+        "canonical": "#e8e5e0",
+        "tonalRamp": [
+          "oklch(15% 0.001 81)",
+          "oklch(26% 0.002 81)",
+          "oklch(38% 0.003 81)",
+          "oklch(49% 0.004 81)",
+          "oklch(61% 0.005 81)",
+          "oklch(72% 0.006 81)",
+          "oklch(84% 0.007 81)",
+          "oklch(95% 0.007 81)"
+        ]
+      },
+      "ink": {
+        "role": "primary",
+        "displayName": "Saleroom Ink",
+        "canonical": "#141211",
+        "tonalRamp": [
+          "oklch(15% 0.004 49)",
+          "oklch(26% 0.004 49)",
+          "oklch(38% 0.003 49)",
+          "oklch(49% 0.003 49)",
+          "oklch(61% 0.002 49)",
+          "oklch(72% 0.002 49)",
+          "oklch(84% 0.001 49)",
+          "oklch(95% 0.001 49)"
+        ]
+      },
+      "ink-soft": {
+        "role": "neutral",
+        "displayName": "Soft Ink",
+        "canonical": "#4a4542",
+        "tonalRamp": [
+          "oklch(15% 0.006 53)",
+          "oklch(26% 0.007 53)",
+          "oklch(38% 0.008 53)",
+          "oklch(49% 0.008 53)",
+          "oklch(61% 0.006 53)",
+          "oklch(72% 0.005 53)",
+          "oklch(84% 0.004 53)",
+          "oklch(95% 0.003 53)"
+        ]
+      },
+      "ink-mute": {
+        "role": "neutral",
+        "displayName": "Muted Ink",
+        "canonical": "#6f6862",
+        "tonalRamp": [
+          "oklch(15% 0.008 63)",
+          "oklch(26% 0.009 63)",
+          "oklch(38% 0.011 63)",
+          "oklch(49% 0.012 63)",
+          "oklch(61% 0.012 63)",
+          "oklch(72% 0.010 63)",
+          "oklch(84% 0.008 63)",
+          "oklch(95% 0.007 63)"
+        ]
+      },
+      "rule": {
+        "role": "neutral",
+        "displayName": "Hairline",
+        "canonical": "#d9d3c9",
+        "tonalRamp": [
+          "oklch(15% 0.003 81)",
+          "oklch(26% 0.005 81)",
+          "oklch(38% 0.007 81)",
+          "oklch(49% 0.009 81)",
+          "oklch(61% 0.011 81)",
+          "oklch(72% 0.013 81)",
+          "oklch(84% 0.015 81)",
+          "oklch(95% 0.014 81)"
+        ]
+      },
+      "rule-strong": {
+        "role": "neutral",
+        "displayName": "Strong Hairline",
+        "canonical": "#b9b1a5",
+        "tonalRamp": [
+          "oklch(15% 0.006 78)",
+          "oklch(26% 0.009 78)",
+          "oklch(38% 0.011 78)",
+          "oklch(49% 0.013 78)",
+          "oklch(61% 0.016 78)",
+          "oklch(72% 0.018 78)",
+          "oklch(84% 0.018 78)",
+          "oklch(95% 0.015 78)"
+        ]
+      },
+      "oxblood": {
+        "role": "secondary",
+        "displayName": "Hammer Oxblood",
+        "canonical": "#7a1f1f",
+        "tonalRamp": [
+          "oklch(15% 0.093 25)",
+          "oklch(26% 0.108 25)",
+          "oklch(38% 0.124 25)",
+          "oklch(49% 0.111 25)",
+          "oklch(61% 0.095 25)",
+          "oklch(72% 0.080 25)",
+          "oklch(84% 0.064 25)",
+          "oklch(95% 0.048 25)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Page titles: The catalogue, Nuancier, Reference."
+      },
+      "lot-numeral": {
+        "displayName": "Lot Numeral",
+        "purpose": "The lot number in fixed cells; thin-space groups; scales with the entry container."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Reference section titles; Notes on this lot a step down."
+      },
+      "lot-title": {
+        "displayName": "Lot Title",
+        "purpose": "The lot's name on the builder and, smaller, on catalogue entries."
+      },
+      "verdict": {
+        "displayName": "Verdict",
+        "purpose": "The one oxblood line after a bid."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Sub-section titles: Contents, categories, Sources, stamp eras."
+      },
+      "interlude": {
+        "displayName": "Interlude",
+        "purpose": "Italic editorial sentences between catalogue rows."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Notes, intros and asides; 62ch max."
+      },
+      "run-in": {
+        "displayName": "Run-in",
+        "purpose": "Option lists and size rows."
+      },
+      "fact": {
+        "displayName": "Fact",
+        "purpose": "Labels, values, navigation, tables, buttons, links."
+      },
+      "folio": {
+        "displayName": "Folio",
+        "purpose": "Lot labels, scale figures, form labels, colophon."
+      },
+      "catalogue-caps": {
+        "displayName": "Catalogue Caps",
+        "purpose": "The auction-convention lot description only."
+      },
+      "figure": {
+        "displayName": "Figure",
+        "purpose": "Bid, estimate and boutique figures on the results sheet."
+      },
+      "bid-figure": {
+        "displayName": "Bid Figure",
+        "purpose": "The bid field."
+      }
+    },
+    "shadows": [
+      {
+        "name": "bag-on-seamless",
+        "value": "3D key-light shadow: radius 6, intensity 0.5 (three.js DirectionalLight); thumbnails use a baked contact-shadow texture",
+        "purpose": "The only shadow in the system: the bag on the studio seamless. Chrome is flat."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-hammer",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "The one easing for every transition and animation."
+      },
+      {
+        "name": "digit-in",
+        "value": "460ms ease-hammer; translateY(0.55em) and clip from below",
+        "purpose": "A changed lot-numeral digit slides up into its fixed cell."
+      },
+      {
+        "name": "flap",
+        "value": "90ms linear per figure; clip top half, scaleY(0.82)",
+        "purpose": "Estimate figures fall like a split-flap on reveal."
+      },
+      {
+        "name": "reveal",
+        "value": "700ms ease-hammer; opacity 0 and translateY(0.25rem) to rest",
+        "purpose": "Verdict and estimate breakdown fade in after the figures settle (delays 520ms, 760ms)."
+      },
+      {
+        "name": "bid-stem",
+        "value": "1100ms ease-hammer on left and opacity",
+        "purpose": "The oxblood bid marker travels to its place on the estimate scale."
+      },
+      {
+        "name": "plate-develop",
+        "value": "placeholder fades 500ms; render fades and un-blurs (6px to 0) over 700ms; reveals spaced 90ms in arrival order",
+        "purpose": "Catalogue plates develop on the seamless, left to right."
+      },
+      {
+        "name": "state",
+        "value": "150 to 200ms ease-hammer on color, text-decoration-color, background-color, stroke",
+        "purpose": "Hover and selection changes."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "all animation and transition durations 0.01ms",
+        "purpose": "prefers-reduced-motion: reduce."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "sm",
+        "value": "640px"
+      },
+      {
+        "name": "md",
+        "value": "768px"
+      },
+      {
+        "name": "lg",
+        "value": "1024px"
+      },
+      {
+        "name": "xl",
+        "value": "1280px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "The one solid ink button per view: Place bid, Bid on another lot.",
+      "html": "<button class=\"ds-btn-primary\">Place bid</button> <button class=\"ds-btn-primary\" disabled>Place bid</button>",
+      "css": ".ds-btn-primary{height:44px;padding:0 24px;background:var(--color-ink);color:var(--color-stock);border:0;border-radius:1px;font-family:var(--font-sans, 'Hanken Grotesk', 'Helvetica Neue', Helvetica, sans-serif);font-size:0.8125rem;line-height:1.25rem;font-weight:500;cursor:pointer;transition:background-color 200ms var(--ease-hammer, cubic-bezier(0.16, 1, 0.3, 1));} .ds-btn-primary:hover{background:var(--color-ink-soft);} .ds-btn-primary:focus-visible{outline:1px solid var(--color-ink);outline-offset:3px;} .ds-btn-primary:disabled{background:var(--color-rule);color:var(--color-ink-mute);cursor:not-allowed;}"
+    },
+    {
+      "name": "Catalogue Link",
+      "kind": "button",
+      "refersTo": null,
+      "description": "Every text action and link: a hairline underline that darkens to ink.",
+      "html": "<a class=\"ds-link\" href=\"#\">Share this lot</a>",
+      "css": ".ds-link{color:var(--color-ink);font-family:var(--font-sans, 'Hanken Grotesk', 'Helvetica Neue', Helvetica, sans-serif);font-size:0.8125rem;line-height:1.25rem;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:0.28em;text-decoration-color:var(--color-rule-strong);transition:text-decoration-color 200ms var(--ease-hammer, cubic-bezier(0.16, 1, 0.3, 1));} .ds-link:hover{text-decoration-color:var(--color-ink);} .ds-link:focus-visible{outline:1px solid var(--color-ink);outline-offset:3px;}"
+    },
+    {
+      "name": "Run-in Option List",
+      "kind": "chip",
+      "refersTo": "run-in-option",
+      "description": "Options as a catalogue run-in: middot-separated names, the choice in ink and underlined.",
+      "html": "<p class=\"ds-runin\"><span class=\"ds-runin-label\">Calf:</span> <a class=\"ds-runin-opt ds-on\" href=\"#\">Togo</a><span class=\"ds-dot\">·</span> <a class=\"ds-runin-opt\" href=\"#\">Epsom</a><span class=\"ds-dot\">·</span> <a class=\"ds-runin-opt\" href=\"#\">Clemence</a><span class=\"ds-dot\">·</span> <a class=\"ds-runin-opt\" href=\"#\">Swift</a><span class=\"ds-dot\">·</span> <a class=\"ds-more\" href=\"#\">and 21 more leathers</a></p>",
+      "css": ".ds-runin{max-width:68ch;margin:0;font-family:var(--font-sans, 'Hanken Grotesk', 'Helvetica Neue', Helvetica, sans-serif);font-size:0.875rem;line-height:1.625rem;color:var(--color-ink-mute);} .ds-runin-label{margin-right:0.5rem;font-weight:500;color:var(--color-ink);} .ds-runin-opt{color:var(--color-ink-mute);text-decoration:none;transition:color 150ms var(--ease-hammer, cubic-bezier(0.16, 1, 0.3, 1));} .ds-runin-opt:hover{color:var(--color-ink);} .ds-runin-opt:focus-visible{outline:1px solid var(--color-ink);outline-offset:2px;} .ds-runin-opt.ds-on{color:var(--color-ink);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:0.3em;} .ds-dot{margin-left:0.4em;color:var(--color-rule-strong);} .ds-more{color:var(--color-ink-mute);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:0.28em;text-decoration-color:var(--color-rule-strong);} .ds-more:hover{color:var(--color-ink);text-decoration-color:var(--color-ink);}"
+    },
+    {
+      "name": "Index Select",
+      "kind": "input",
+      "refersTo": "index-select",
+      "description": "A filter in the index bar: muted label, value on a single underline with a drawn chevron.",
+      "html": "<label class=\"ds-idx\"><span class=\"ds-idx-label\">Leather</span><span class=\"ds-idx-wrap\"><select class=\"ds-idx-select\"><option>All leathers</option><option>Togo</option></select><svg class=\"ds-chev\" viewBox=\"0 0 10 6\"><path d=\"M0.5 0.5 L5 5 L9.5 0.5\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1\"/></svg></span></label>",
+      "css": ".ds-idx{display:inline-flex;align-items:baseline;gap:0.5rem;font-family:var(--font-sans, 'Hanken Grotesk', 'Helvetica Neue', Helvetica, sans-serif);} .ds-idx-label{font-size:0.6875rem;line-height:1rem;color:var(--color-ink-mute);} .ds-idx-wrap{position:relative;} .ds-idx-select{appearance:none;border:0;border-bottom:1px solid var(--color-rule-strong);border-radius:0;background:transparent;padding:2px 20px 2px 0;font:inherit;font-size:0.8125rem;line-height:1.25rem;color:var(--color-ink-soft);cursor:pointer;transition:border-color 200ms var(--ease-hammer, cubic-bezier(0.16, 1, 0.3, 1));} .ds-idx-select:hover,.ds-idx-select:focus-visible{border-color:var(--color-ink);outline:none;} .ds-chev{position:absolute;right:2px;top:50%;width:10px;height:6px;transform:translateY(-50%);color:var(--color-ink-mute);pointer-events:none;}"
+    },
+    {
+      "name": "Bid Field",
+      "kind": "input",
+      "refersTo": null,
+      "description": "The bid: a light 2.25rem figure on an ink underline that thickens on focus; oxblood caret.",
+      "html": "<div class=\"ds-bid\"><span class=\"ds-bid-cur\">$</span><input class=\"ds-bid-input\" inputmode=\"numeric\" placeholder=\"0\" value=\"24,500\"></div>",
+      "css": ".ds-bid{display:flex;align-items:baseline;gap:4px;border-bottom:1px solid var(--color-ink);padding-bottom:4px;font-family:var(--font-sans, 'Hanken Grotesk', 'Helvetica Neue', Helvetica, sans-serif);} .ds-bid:focus-within{border-bottom-width:2px;padding-bottom:3px;} .ds-bid-cur{font-size:2.25rem;font-weight:300;line-height:1;color:var(--color-ink-mute);} .ds-bid-input{flex:1;min-width:0;border:0;background:transparent;font:inherit;font-size:2.25rem;font-weight:300;line-height:1;color:var(--color-ink);caret-color:var(--color-oxblood);font-variant-numeric:lining-nums tabular-nums;outline:none;} .ds-bid-input::placeholder{color:var(--color-ink-mute);}"
+    },
+    {
+      "name": "Running Head",
+      "kind": "nav",
+      "refersTo": null,
+      "description": "Wordmark left, four plain links right, one hairline beneath.",
+      "html": "<header class=\"ds-head\"><a class=\"ds-mark\" href=\"#\">Build a <i>Birkin</i></a><nav class=\"ds-nav\"><a href=\"#\">The sale</a><a href=\"#\">Catalogue</a><a href=\"#\">Nuancier</a><a href=\"#\">Reference</a></nav></header>",
+      "css": ".ds-head{display:flex;align-items:baseline;justify-content:space-between;gap:24px;padding:16px 24px;border-bottom:1px solid var(--color-rule);background:var(--color-stock);} .ds-mark{font-family:var(--font-display, 'Bodoni Moda', 'Bodoni 72', Didot, serif);font-size:1.375rem;line-height:1;letter-spacing:-0.01em;color:var(--color-ink);text-decoration:none;white-space:nowrap;} .ds-nav{display:flex;gap:32px;font-family:var(--font-sans, 'Hanken Grotesk', 'Helvetica Neue', Helvetica, sans-serif);font-size:0.8125rem;line-height:1.25rem;} .ds-nav a{color:var(--color-ink);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:0.28em;text-decoration-color:var(--color-rule-strong);transition:text-decoration-color 200ms var(--ease-hammer, cubic-bezier(0.16, 1, 0.3, 1));} .ds-nav a:hover{text-decoration-color:var(--color-ink);} .ds-nav a:focus-visible{outline:1px solid var(--color-ink);outline-offset:3px;}"
+    },
+    {
+      "name": "Lot Head",
+      "kind": "custom",
+      "refersTo": null,
+      "description": "The specialist's entry head: Lot label, Didone numeral with thin-space groups, title, caps description, sans aside.",
+      "html": "<header class=\"ds-lot\"><p class=\"ds-lot-line\"><span class=\"ds-lot-label\">Lot</span><span class=\"ds-lot-num\">371&#8201;530&#8201;369</span></p><h1 class=\"ds-lot-title\">Birkin 25</h1><p class=\"ds-lot-caps\">A Rose Sakura Swift leather Birkin 25 with gold hardware</p><p class=\"ds-lot-aside\">Swift. Smooth, fine-grained calf that takes colour brightly.</p></header>",
+      "css": ".ds-lot{font-family:var(--font-sans, 'Hanken Grotesk', 'Helvetica Neue', Helvetica, sans-serif);color:var(--color-ink);} .ds-lot-line{display:flex;align-items:baseline;gap:12px;margin:0;white-space:nowrap;} .ds-lot-label{font-size:0.8125rem;font-weight:500;} .ds-lot-num{font-family:var(--font-display, 'Bodoni Moda', 'Bodoni 72', Didot, serif);font-size:5rem;line-height:0.86;letter-spacing:-0.02em;font-variant-numeric:lining-nums tabular-nums;} .ds-lot-title{margin:24px 0 0;font-family:var(--font-display, 'Bodoni Moda', 'Bodoni 72', Didot, serif);font-weight:400;font-size:2.75rem;line-height:1.05;letter-spacing:-0.01em;} .ds-lot-caps{margin:12px 0 0;max-width:58ch;font-size:0.6875rem;line-height:1.6;font-weight:500;letter-spacing:0.06em;text-transform:uppercase;} .ds-lot-aside{margin:12px 0 0;max-width:60ch;font-size:0.9375rem;line-height:1.5;color:var(--color-ink-soft);}"
+    },
+    {
+      "name": "Catalogue Plate Entry",
+      "kind": "card",
+      "refersTo": "plate",
+      "description": "A lot in the catalogue: a 3:4 plate on the seamless with a faint outline placeholder, then folio, title, caps, estimate.",
+      "html": "<a class=\"ds-entry\" href=\"#\"><div class=\"ds-plate\"><svg viewBox=\"-30 -64 60 80\"><path d=\"M-14 -2 L14 -2 L12.6 -26 L-12.6 -26 Z M-7 -26 C-7 -40 7 -40 7 -26 M-13 -18 L13 -18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"0.4\"/></svg><span class=\"ds-chip\"><i style=\"background:#E8B4B8\"></i>Rose Sakura</span></div><p class=\"ds-folio\">Lot 371&#8201;530&#8201;369</p><h3 class=\"ds-entry-title\">Birkin 25</h3><p class=\"ds-entry-caps\">A Rose Sakura Swift leather Birkin 25 with gold hardware</p><p class=\"ds-entry-est\">$23,000–31,000</p></a>",
+      "css": ".ds-entry{display:block;width:240px;color:var(--color-ink);text-decoration:none;font-family:var(--font-sans, 'Hanken Grotesk', 'Helvetica Neue', Helvetica, sans-serif);} .ds-plate{position:relative;aspect-ratio:3/4;background:var(--color-seamless);color:var(--color-rule-strong);overflow:hidden;} .ds-plate svg{position:absolute;inset:0;width:100%;height:100%;opacity:0.5;} .ds-chip{position:absolute;left:14px;bottom:12px;display:flex;align-items:center;gap:8px;font-size:0.6875rem;line-height:1rem;color:var(--color-ink-mute);} .ds-chip i{display:inline-block;width:10px;height:10px;box-shadow:0 0 0 1px rgba(0,0,0,0.1);} .ds-folio{margin:12px 2px 0;font-size:0.6875rem;line-height:1rem;color:var(--color-ink-mute);font-variant-numeric:tabular-nums;} .ds-entry-title{margin:4px 2px 0;font-family:var(--font-display, 'Bodoni Moda', 'Bodoni 72', Didot, serif);font-weight:400;font-size:1.5rem;line-height:1.25;text-decoration-thickness:1px;text-underline-offset:0.2em;} .ds-entry:hover .ds-entry-title{text-decoration-line:underline;} .ds-entry:focus-visible{outline:1px solid var(--color-ink);outline-offset:-1px;} .ds-entry-caps{margin:6px 2px 0;font-size:0.6875rem;line-height:1.45;font-weight:500;letter-spacing:0.06em;text-transform:uppercase;color:var(--color-ink-soft);} .ds-entry-est{margin:8px 2px 0;font-size:0.8125rem;line-height:1.25rem;font-variant-numeric:tabular-nums;}"
+    },
+    {
+      "name": "Bid Verdict",
+      "kind": "custom",
+      "refersTo": "bid-verdict",
+      "description": "After the bid: the results sheet and the one oxblood line.",
+      "html": "<div class=\"ds-verdict\"><dl><div><dt>Bid</dt><dd>$24,500</dd></div><div><dt>Estimate</dt><dd>$23,000–31,000</dd></div></dl><p class=\"ds-verdict-line\">Good deal!</p><p class=\"ds-verdict-note\">You bid $24,500, 9% under the middle of the estimate.</p></div>",
+      "css": ".ds-verdict{font-family:var(--font-sans, 'Hanken Grotesk', 'Helvetica Neue', Helvetica, sans-serif);color:var(--color-ink);max-width:28rem;} .ds-verdict dl{margin:0;border-top:1px solid var(--color-rule);} .ds-verdict dl div{display:flex;justify-content:space-between;align-items:baseline;gap:24px;padding:12px 0;border-bottom:1px solid var(--color-rule);} .ds-verdict dt{font-size:0.8125rem;color:var(--color-ink-soft);} .ds-verdict dd{margin:0;font-size:1.375rem;font-weight:500;line-height:1;font-variant-numeric:tabular-nums;} .ds-verdict-line{margin:32px 0 0;font-family:var(--font-display, 'Bodoni Moda', 'Bodoni 72', Didot, serif);font-size:2.125rem;line-height:1.05;letter-spacing:-0.015em;color:var(--color-oxblood);} .ds-verdict-note{margin:8px 0 0;font-size:0.8125rem;line-height:1.25rem;color:var(--color-ink-soft);}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Sale Catalogue",
+    "overview": "**Creative North Star: \"The Sale Catalogue\"**\n\nEvery Birkin is a lot in an endless sale. The site is set like an auction house's handbag catalogue: coated stock, black ink, a studio seamless for the plates, hairline rules, and one oxblood reserved for judgement. The builder is a two-page spread (the live 3D plate on the left page, the specialist's entry on the right), the index is the catalogue itself, and the price game is a bid against a printed estimate that turns over figure by figure.\n\nDensity is that of a well-set catalogue: generous margins, tight hairline structure, many facts at small sizes, and a few very large Didone numerals and titles that carry the page. Nothing is a card, nothing floats, nothing glows. The 3D bag is the only image and the only thing with a shadow; everything else is ink on paper. The serif is a display voice only; every line a visitor reads for information is set in a quiet grotesque with lining, tabular figures.\n\nThe configurator default (render left, accordion of options right, sticky price bar at the bottom) is refused. Options are written as catalogue run-in lists, sizes are drawn as nested graded outlines, and the price is never shown before the visitor bids.",
+    "keyCharacteristics": [
+      "Coated-stock ground, ink type, hairline rules; flat, 0 to 1px corners.",
+      "Bodoni Moda for display only; Hanken Grotesk for all reading text.",
+      "Lining tabular figures everywhere numbers live; lot numbers grouped with thin spaces.",
+      "Plates develop on the studio seamless, in order, from a faint drawn outline.",
+      "Oxblood appears only when the page passes judgement.",
+      "Motion is mechanical and printerly: digits slide into fixed cells, estimate figures fall like flaps."
+    ],
+    "rules": [
+      {
+        "name": "The Hammer Rule",
+        "body": "Oxblood marks judgement and nothing else: the verdict, the bid against the estimate, a refused entry. If a screen has no moment of judgement, it has no oxblood.",
+        "section": "colors"
+      },
+      {
+        "name": "The Seamless Rule",
+        "body": "Any surface a bag appears on, or will appear on, is the studio seamless. Plates never sit on stock, white, or a gradient.",
+        "section": "colors"
+      },
+      {
+        "name": "The Display-Only Serif Rule",
+        "body": "Bodoni is for the wordmark, page and section titles, the lot numeral, lot titles, the verdict, the drop cap and the catalogue interludes. Notes, tables, figures, colour names, captions and small tags are always Hanken Grotesk. The aside voice is sans, upright, in soft ink.",
+        "section": "typography"
+      },
+      {
+        "name": "The Thin-Space Lot Rule",
+        "body": "Lot numbers group in threes with thin spaces (U+2009): \"371 530 369\". Counts and money keep commas: \"12,480 lots\", \"$23,000–31,000\". An estimate prints the currency once with an unspaced en dash.",
+        "section": "typography"
+      },
+      {
+        "name": "The Caps-Once Rule",
+        "body": "Uppercase is reserved for the auction-convention lot description. No uppercase labels, tags, or headings elsewhere.",
+        "section": "typography"
+      },
+      {
+        "name": "The One Shadow Rule",
+        "body": "The only shadow on any page belongs to the bag. If an element needs separation, give it a hairline.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "**Do** put every bag on the studio seamless (#E8E5E0), live, in thumbnails, and in placeholders.",
+      "**Do** set reading text in Hanken Grotesk and keep Bodoni for display: titles, the lot numeral, the verdict, the drop cap, interludes.",
+      "**Do** use lining tabular figures for every number, thin-space groups for lot numbers, and commas for counts and money.",
+      "**Do** write options as run-in lists with the current choice in ink and underlined.",
+      "**Do** divide with hairlines (#D9D3C9), stepping up to strong hairline and then 1px ink for weight.",
+      "**Do** keep the price behind the bid: the estimate appears only after the visitor names a figure.",
+      "**Do** label every price as an estimate.",
+      "**Do** keep verdict copy plain and friendly (\"Spot on!\", \"Good deal!\", \"You've overpriced it.\")."
+    ],
+    "donts": [
+      "**Don't** use oxblood for links, buttons, fills, highlights, or anything that is not a judgement.",
+      "**Don't** add shadows, cards, rounded containers, or blurs to chrome; the bag's shadow is the only one.",
+      "**Don't** set notes, tables, captions, colour names, or tags in the serif.",
+      "**Don't** use uppercase anywhere except the lot description.",
+      "**Don't** build checkbox grids, segmented controls, or accordions for options.",
+      "**Don't** use Hermès marks, the carriage logo, or the orange box as branding.",
+      "**Don't** fabricate sale records, testimonials or quotes to fill a layout."
+    ]
+  }
+}
