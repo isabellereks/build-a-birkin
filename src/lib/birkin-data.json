@@ -1,0 +1,3188 @@
+{
+  "meta": {
+    "generated": "2026-12-04",
+    "currency": "USD",
+    "notes": "See birkin-notes.md for sources and uncertainty. Fields with 'confidence':'medium' or '*Estimated': true are best-effort.",
+    "himalayaColorNote": "Himalaya is a gradient (white->smoky grey) on matte niloticus; priced via the Himalaya model/leather, so its colour modifier is neutral (1.0) to avoid double counting."
+  },
+  "sizes": [
+    {
+      "id": "birkin-20",
+      "name": "Birkin 20",
+      "widthCm": 20,
+      "heightCm": 16,
+      "depthCm": 10.5,
+      "introduced": 2019,
+      "notes": "Never a regular-line size. Exists only as limited editions: Birkin Faubourg 20 (2019 onward) and Birkin Faubourg Sellier 20 variants. Dimensions approximate.",
+      "retailUSD": 15500,
+      "retailEstimated": true,
+      "resaleMultiplier": 4.0
+    },
+    {
+      "id": "birkin-25",
+      "name": "Birkin 25",
+      "widthCm": 25,
+      "heightCm": 20,
+      "depthCm": 13,
+      "introduced": null,
+      "notes": "Most sought-after current size. Retourné and Sellier. Some guides give 25 × 19 × 13.",
+      "retailUSD": 13500,
+      "retailEstimated": false,
+      "resaleMultiplier": 1.8
+    },
+    {
+      "id": "birkin-30",
+      "name": "Birkin 30",
+      "widthCm": 30,
+      "heightCm": 22,
+      "depthCm": 16,
+      "introduced": null,
+      "notes": "Classic everyday size. Retourné and Sellier.",
+      "retailUSD": 14900,
+      "retailEstimated": false,
+      "resaleMultiplier": 1.55
+    },
+    {
+      "id": "birkin-35",
+      "name": "Birkin 35",
+      "widthCm": 35,
+      "heightCm": 25,
+      "depthCm": 18,
+      "introduced": 1984,
+      "notes": "Closest to the original 1984 proportions; the historical default size.",
+      "retailUSD": 16300,
+      "retailEstimated": false,
+      "resaleMultiplier": 1.25
+    },
+    {
+      "id": "birkin-40",
+      "name": "Birkin 40",
+      "widthCm": 40,
+      "heightCm": 30,
+      "depthCm": 21,
+      "introduced": null,
+      "notes": "Large size; produced in lower volume today. Some guides give depth 20 cm.",
+      "retailUSD": 20300,
+      "retailEstimated": false,
+      "resaleMultiplier": 1.1
+    },
+    {
+      "id": "birkin-50",
+      "name": "Birkin 50 (Voyage)",
+      "widthCm": 50,
+      "heightCm": 40,
+      "depthCm": 24,
+      "introduced": null,
+      "notes": "Travel size, rarely produced. Dimensions approximate.",
+      "retailUSD": 26000,
+      "retailEstimated": true,
+      "resaleMultiplier": 1.2
+    },
+    {
+      "id": "hac-32",
+      "name": "HAC 32",
+      "widthCm": 32,
+      "heightCm": 29,
+      "depthCm": 16,
+      "introduced": null,
+      "notes": "Haut à Courroies: the taller, longer-handled ancestor of the Birkin (orig. 1890s saddle bag). Smaller HACs are uncommon. Dimensions approximate.",
+      "retailUSD": 16000,
+      "retailEstimated": true,
+      "resaleMultiplier": 1.3
+    },
+    {
+      "id": "hac-36",
+      "name": "HAC 36",
+      "widthCm": 36,
+      "heightCm": 33,
+      "depthCm": 18,
+      "introduced": null,
+      "notes": "Dimensions approximate.",
+      "retailUSD": 17500,
+      "retailEstimated": true,
+      "resaleMultiplier": 1.2
+    },
+    {
+      "id": "hac-40",
+      "name": "HAC 40",
+      "widthCm": 40,
+      "heightCm": 36,
+      "depthCm": 21,
+      "introduced": null,
+      "notes": "Most common HAC size. Dimensions approximate.",
+      "retailUSD": 20500,
+      "retailEstimated": true,
+      "resaleMultiplier": 1.15
+    },
+    {
+      "id": "hac-45",
+      "name": "HAC 45",
+      "widthCm": 45,
+      "heightCm": 38,
+      "depthCm": 22,
+      "introduced": null,
+      "notes": "Dimensions approximate.",
+      "retailUSD": 23000,
+      "retailEstimated": true,
+      "resaleMultiplier": 1.1
+    },
+    {
+      "id": "hac-50",
+      "name": "HAC 50",
+      "widthCm": 50,
+      "heightCm": 42,
+      "depthCm": 24,
+      "introduced": null,
+      "notes": "Largest HAC; travel scale. Dimensions approximate.",
+      "retailUSD": 26500,
+      "retailEstimated": true,
+      "resaleMultiplier": 1.1
+    },
+    {
+      "id": "shoulder-birkin-42",
+      "name": "Shoulder Birkin 42",
+      "widthCm": 42,
+      "heightCm": 30,
+      "depthCm": 22,
+      "introduced": null,
+      "notes": "Vintage/discontinued (c. 2013) shoulder-strap-length handle version, also produced in a 40 cm format; JPG-era shoulder Birkins (Jean Paul Gaultier, 2000s) belong here. Dimensions approximate.",
+      "retailUSD": null,
+      "retailEstimated": true,
+      "resaleMultiplier": null,
+      "resaleUSDTypical": 14000
+    },
+    {
+      "id": "shoulder-birkin-2024",
+      "name": "Shoulder Birkin (2024 relaunch)",
+      "widthCm": null,
+      "heightCm": null,
+      "depthCm": null,
+      "introduced": 2024,
+      "notes": "Relaunched with long handles to wear on the shoulder. Sources disagree on its sizes.",
+      "retailUSD": 17000,
+      "retailEstimated": true,
+      "resaleMultiplier": 1.3
+    }
+  ],
+  "models": [
+    {
+      "id": "standard-retourne",
+      "name": "Standard (Retourné)",
+      "description": "Classic construction: the bag is sewn inside-out then turned, giving soft rounded edges.",
+      "years": "1984-present",
+      "sizesAvailable": [
+        "birkin-25",
+        "birkin-30",
+        "birkin-35",
+        "birkin-40",
+        "birkin-50"
+      ],
+      "priceModifier": 1.0,
+      "rarity": 1
+    },
+    {
+      "id": "sellier",
+      "name": "Sellier",
+      "description": "Exterior saddle-stitched construction with sharp painted edges; structured. Long made in exotics; widely available in Epsom/other leathers from c. 2020.",
+      "years": "c.2020-present (regular leathers); earlier in exotics",
+      "sizesAvailable": [
+        "birkin-20",
+        "birkin-25",
+        "birkin-30",
+        "birkin-35",
+        "birkin-40"
+      ],
+      "priceModifier": 1.03,
+      "rarity": 2
+    },
+    {
+      "id": "hac-haut-a-courroies",
+      "name": "HAC (Haut à Courroies)",
+      "description": "Taller body, longer straps; the 1890s saddle-carrier ancestor of the Birkin.",
+      "years": "pre-1984-present (low volume)",
+      "sizesAvailable": [
+        "hac-32",
+        "hac-36",
+        "hac-40",
+        "hac-45",
+        "hac-50"
+      ],
+      "priceModifier": 1.0,
+      "rarity": 3
+    },
+    {
+      "id": "shoulder-birkin",
+      "name": "Shoulder Birkin",
+      "description": "Elongated handles to carry on the shoulder; vintage 40/42 cm, relaunched 2024.",
+      "years": "c.2000s-2013; 2024-present",
+      "sizesAvailable": [
+        "shoulder-birkin-42",
+        "shoulder-birkin-2024"
+      ],
+      "priceModifier": 1.0,
+      "rarity": 3
+    },
+    {
+      "id": "jpg-shoulder-birkin",
+      "name": "JPG Shoulder Birkin",
+      "description": "Jean Paul Gaultier-era (Hermès creative director 2003-2010) Shoulder Birkin, often with contrast leather details.",
+      "years": "c.2004-2010",
+      "sizesAvailable": [
+        "shoulder-birkin-42"
+      ],
+      "priceModifier": 1.15,
+      "rarity": 4
+    },
+    {
+      "id": "faubourg",
+      "name": "Faubourg",
+      "description": "Trompe-l'oeil Birkin 20 whose front depicts the Hermès flagship at 24 Faubourg Saint-Honore in leather marquetry. Several numbered variants (incl. snow/night themes and a Sellier 'Rainy Day').",
+      "years": "2019-present (limited releases)",
+      "sizesAvailable": [
+        "birkin-20"
+      ],
+      "priceModifier": 1.0,
+      "rarity": 5
+    },
+    {
+      "id": "cargo",
+      "name": "Cargo",
+      "description": "Toile Goéland canvas body with Swift trim, exterior pockets, contrast stitching; lighter weight.",
+      "years": "c.2022-present",
+      "sizesAvailable": [
+        "birkin-25",
+        "birkin-35"
+      ],
+      "priceModifier": 1.55,
+      "rarity": 3
+    },
+    {
+      "id": "touch",
+      "name": "Touch",
+      "description": "Combines a calf body (Togo/Swift) with an exotic flap/handles (croc or alligator).",
+      "years": "c.2018-present",
+      "sizesAvailable": [
+        "birkin-25",
+        "birkin-30",
+        "birkin-35"
+      ],
+      "priceModifier": 1.92,
+      "rarity": 3
+    },
+    {
+      "id": "lizard-touch",
+      "name": "Lizard Touch",
+      "description": "Touch construction with lizard instead of croc details.",
+      "years": "c.2019-present",
+      "sizesAvailable": [
+        "birkin-25",
+        "birkin-30"
+      ],
+      "priceModifier": 1.6,
+      "rarity": 4
+    },
+    {
+      "id": "shadow",
+      "name": "Shadow",
+      "description": "Pierre Hardy design: no exterior hardware or flap; the strap, turn-lock and padlock are embossed/moulded into the leather (Swift).",
+      "years": "2009-c.2012",
+      "sizesAvailable": [
+        "birkin-25",
+        "birkin-30",
+        "birkin-35"
+      ],
+      "priceModifier": 1.3,
+      "rarity": 4
+    },
+    {
+      "id": "tressage",
+      "name": "Tressage",
+      "description": "Woven (tresse) leather strips forming the body or panels.",
+      "years": "c.2012-2013",
+      "sizesAvailable": [
+        "birkin-35"
+      ],
+      "priceModifier": 1.4,
+      "rarity": 5
+    },
+    {
+      "id": "ghillies",
+      "name": "Ghillies",
+      "description": "Pierre Hardy design with perforated, brogue-like 'ghillies' leather patterns.",
+      "years": "c.2012-2014",
+      "sizesAvailable": [
+        "birkin-30",
+        "birkin-35"
+      ],
+      "priceModifier": 1.15,
+      "rarity": 4
+    },
+    {
+      "id": "picnic",
+      "name": "Picnic",
+      "description": "Wicker (osier) body with Swift trim; reissued in limited runs.",
+      "years": "c.2011; 2019-present intermittently",
+      "sizesAvailable": [
+        "birkin-25",
+        "birkin-35"
+      ],
+      "priceModifier": 2.14,
+      "rarity": 4
+    },
+    {
+      "id": "club",
+      "name": "Club",
+      "description": "Sporty leather combination edition (mixed leathers/colours).",
+      "years": "c.2010s (exact years uncertain)",
+      "sizesAvailable": [
+        "birkin-35"
+      ],
+      "priceModifier": 1.1,
+      "rarity": 4
+    },
+    {
+      "id": "cut-out",
+      "name": "Cut-out",
+      "description": "Laser-cut/cut-out leather panels revealing contrast leather beneath.",
+      "years": "c.2010s (exact years uncertain)",
+      "sizesAvailable": [
+        "birkin-35"
+      ],
+      "priceModifier": 1.3,
+      "rarity": 5
+    },
+    {
+      "id": "rock",
+      "name": "Rock",
+      "description": "Embellished Birkin with studs and metal detailing.",
+      "years": "c.2024-present",
+      "sizesAvailable": [
+        "birkin-25"
+      ],
+      "priceModifier": 2.3,
+      "rarity": 4
+    },
+    {
+      "id": "in-and-out",
+      "name": "In-and-Out",
+      "description": "Exterior side pockets and inverted, exposed construction details.",
+      "years": "2021-c.2023",
+      "sizesAvailable": [
+        "birkin-25",
+        "birkin-30",
+        "birkin-35"
+      ],
+      "priceModifier": 1.1,
+      "rarity": 3
+    },
+    {
+      "id": "fray-fray",
+      "name": "Fray Fray",
+      "description": "Toile canvas with deliberately frayed edges and Swift leather trim.",
+      "years": "c.2018",
+      "sizesAvailable": [
+        "birkin-35"
+      ],
+      "priceModifier": 1.2,
+      "rarity": 4
+    },
+    {
+      "id": "himalaya",
+      "name": "Himalaya",
+      "description": "Matte niloticus crocodile hand-dyed in a white-to-smoky-grey gradient evoking the Himalayas; the most valuable regular-production Birkin colourway. Diamond versions have 18k white-gold hardware set with diamonds.",
+      "years": "c.2008-present (very limited)",
+      "sizesAvailable": [
+        "birkin-25",
+        "birkin-30",
+        "birkin-35"
+      ],
+      "priceModifier": 4.0,
+      "rarity": 5
+    },
+    {
+      "id": "bi-tri-color-special-order-hss",
+      "name": "Bi/Tri-colour Special Order (HSS)",
+      "description": "Horseshoe-stamped special order: client-chosen exterior/interior/piping colours, hardware and stitching. Marked with a small horseshoe stamp.",
+      "years": "c.2000s-present",
+      "sizesAvailable": [
+        "birkin-25",
+        "birkin-30",
+        "birkin-35",
+        "birkin-40"
+      ],
+      "priceModifier": 1.25,
+      "rarity": 4
+    },
+    {
+      "id": "verso",
+      "name": "Verso",
+      "description": "Exterior in one colour, interior (lining and inner surfaces) in a contrasting one.",
+      "years": "c.2016-present",
+      "sizesAvailable": [
+        "birkin-25",
+        "birkin-30",
+        "birkin-35"
+      ],
+      "priceModifier": 1.05,
+      "rarity": 3
+    },
+    {
+      "id": "colormatic",
+      "name": "Colormatic",
+      "description": "Multi-colour panels (body, gussets, handles, straps in different bright colours).",
+      "years": "c.2021",
+      "sizesAvailable": [
+        "birkin-25",
+        "birkin-30"
+      ],
+      "priceModifier": 1.6,
+      "rarity": 4
+    },
+    {
+      "id": "casaque",
+      "name": "Casaque",
+      "description": "Bold colour-blocking inspired by jockey silks (casaques); more common on Kelly.",
+      "years": "c.2019-2020",
+      "sizesAvailable": [
+        "birkin-25",
+        "birkin-30"
+      ],
+      "priceModifier": 1.4,
+      "rarity": 4
+    },
+    {
+      "id": "so-black",
+      "name": "So Black",
+      "description": "Black Box (or other) leather with black PVD-coated hardware.",
+      "years": "2010-c.2014",
+      "sizesAvailable": [
+        "birkin-30",
+        "birkin-35",
+        "birkin-40"
+      ],
+      "priceModifier": 1.5,
+      "rarity": 4
+    },
+    {
+      "id": "ombre-lizard",
+      "name": "Ombré Lizard",
+      "description": "Lizard dyed in a gradient (e.g. black-to-grey or brown tones).",
+      "years": "c.2010s",
+      "sizesAvailable": [
+        "birkin-25",
+        "birkin-30"
+      ],
+      "priceModifier": 1.2,
+      "rarity": 5
+    },
+    {
+      "id": "toile-leather",
+      "name": "Toile & Leather",
+      "description": "Toile H / Toile canvas body with leather trim; a classic, lower-priced combination.",
+      "years": "1980s-present",
+      "sizesAvailable": [
+        "birkin-30",
+        "birkin-35",
+        "birkin-40"
+      ],
+      "priceModifier": 0.85,
+      "rarity": 2
+    },
+    {
+      "id": "vibrato",
+      "name": "Vibrato",
+      "description": "Vibrato (goat suede) panels with Swift trim.",
+      "years": "c.2008 (uncertain)",
+      "sizesAvailable": [
+        "birkin-30",
+        "birkin-35"
+      ],
+      "priceModifier": 1.1,
+      "rarity": 4
+    },
+    {
+      "id": "felt-feutre",
+      "name": "Felt (Feutre)",
+      "description": "Felted wool body with leather trim.",
+      "years": "c.2010s (uncertain)",
+      "sizesAvailable": [
+        "birkin-35"
+      ],
+      "priceModifier": 0.95,
+      "rarity": 4
+    },
+    {
+      "id": "sac-bijou",
+      "name": "Sac Bijou",
+      "description": "Jewelry Birkin by Pierre Hardy (2012): rose gold and diamonds, a 'bag' as a jewel; priced in the millions. Not a real handbag size.",
+      "years": "2012",
+      "sizesAvailable": [],
+      "priceModifier": 150.0,
+      "rarity": 5
+    }
+  ],
+  "leathers": [
+    {
+      "id": "togo",
+      "name": "Togo",
+      "category": "calf",
+      "grain": "Taurillon (young bull) with pronounced natural vein-like pebbled grain; scratch resistant, slouches slightly.",
+      "texture": "togo",
+      "priceModifier": 1.0
+    },
+    {
+      "id": "epsom",
+      "name": "Epsom",
+      "category": "calf",
+      "grain": "Embossed, hot-pressed fine regular grain; rigid, light, holds shape; colours very saturated.",
+      "texture": "epsom",
+      "priceModifier": 1.0
+    },
+    {
+      "id": "clemence",
+      "name": "Clémence",
+      "category": "calf",
+      "grain": "Taurillon with larger, flatter, more matte grain than Togo; heavier and slouchier.",
+      "texture": "clemence",
+      "priceModifier": 0.98,
+      "resaleAdjust": 0.92
+    },
+    {
+      "id": "taurillon-clemence",
+      "name": "Taurillon Clémence",
+      "category": "calf",
+      "grain": "Clémence by its full name: young bull calf with a broad, flat grain.",
+      "texture": "clemence",
+      "priceModifier": 0.98,
+      "resaleAdjust": 0.92
+    },
+    {
+      "id": "swift",
+      "name": "Swift",
+      "category": "calf",
+      "grain": "Smooth, fine, slightly glossy calfskin; soft; shows scratches.",
+      "texture": "swift",
+      "priceModifier": 1.0,
+      "resaleAdjust": 0.95
+    },
+    {
+      "id": "box",
+      "name": "Box",
+      "category": "calf",
+      "grain": "Veau Box: smooth, glazed calf that develops a patina; the original 1984 Birkin leather family.",
+      "texture": "box",
+      "priceModifier": 1.05
+    },
+    {
+      "id": "chevre-mysore",
+      "name": "Chèvre Mysore",
+      "category": "goat",
+      "grain": "Fine, tight goat grain; lightweight and durable; vivid colours.",
+      "texture": "chevre",
+      "priceModifier": 1.07
+    },
+    {
+      "id": "chevre-chamkila",
+      "name": "Chèvre Chamkila",
+      "category": "goat",
+      "grain": "Goat with slightly coarser grain than Mysore.",
+      "texture": "chevre",
+      "priceModifier": 1.07
+    },
+    {
+      "id": "barenia",
+      "name": "Barenia",
+      "category": "calf",
+      "grain": "Saddle-leather calf, oiled, smooth, darkens and patinas; water-sensitive.",
+      "texture": "barenia",
+      "priceModifier": 1.1
+    },
+    {
+      "id": "barenia-faubourg",
+      "name": "Barenia Faubourg",
+      "category": "calf",
+      "grain": "Updated Barenia with a fine natural grain; keeps the patina, resists scratches better.",
+      "texture": "barenia",
+      "priceModifier": 1.12
+    },
+    {
+      "id": "evercolor",
+      "name": "Evercolor",
+      "category": "calf",
+      "grain": "Soft calf with a fine, faint grain; matte; light.",
+      "texture": "evercolor",
+      "priceModifier": 1.0
+    },
+    {
+      "id": "evergrain",
+      "name": "Evergrain",
+      "category": "calf",
+      "grain": "Calf with slightly more visible grain than Evercolor.",
+      "texture": "evercolor",
+      "priceModifier": 1.0
+    },
+    {
+      "id": "novillo",
+      "name": "Novillo",
+      "category": "calf",
+      "grain": "Soft calf with a medium grain between Togo and Clémence.",
+      "texture": "novillo",
+      "priceModifier": 0.97
+    },
+    {
+      "id": "fjord",
+      "name": "Fjord",
+      "category": "calf",
+      "grain": "Robust waterproof-ish calf with a deep, irregular grain; older (1990s-2000s).",
+      "texture": "fjord",
+      "priceModifier": 0.95,
+      "resaleAdjust": 0.85
+    },
+    {
+      "id": "vache-hunter",
+      "name": "Vache Hunter",
+      "category": "calf",
+      "grain": "Thick, smooth cowhide that ages beautifully; often used with Toile.",
+      "texture": "vache",
+      "priceModifier": 1.05
+    },
+    {
+      "id": "vache-naturelle",
+      "name": "Vache Naturelle",
+      "category": "calf",
+      "grain": "Untreated natural cowhide that tans dramatically with sun.",
+      "texture": "vache",
+      "priceModifier": 1.05
+    },
+    {
+      "id": "ardennes",
+      "name": "Ardennes",
+      "category": "calf",
+      "grain": "Embossed calf with tighter grain than Togo; vintage (1990s-2000s).",
+      "texture": "togo",
+      "priceModifier": 0.95
+    },
+    {
+      "id": "courchevel",
+      "name": "Courchevel",
+      "category": "calf",
+      "grain": "Embossed calf, predecessor of Epsom; rigid, tight grain (1990s-2000s).",
+      "texture": "epsom",
+      "priceModifier": 0.95
+    },
+    {
+      "id": "butler",
+      "name": "Butler",
+      "category": "calf",
+      "grain": "Soft calf with a fine matte grain (uncommon).",
+      "texture": "clemence",
+      "priceModifier": 1.0
+    },
+    {
+      "id": "tadelakt",
+      "name": "Tadelakt",
+      "category": "calf",
+      "grain": "Smooth, slightly shiny calf with a waxy feel; scratch-prone.",
+      "texture": "swift",
+      "priceModifier": 1.03
+    },
+    {
+      "id": "taurillon-maurice",
+      "name": "Taurillon Maurice",
+      "category": "calf",
+      "grain": "Sturdier taurillon with uneven natural grain, used for travel bags.",
+      "texture": "togo",
+      "priceModifier": 1.0
+    },
+    {
+      "id": "veau-doblis",
+      "name": "Veau Doblis",
+      "category": "calf",
+      "grain": "Suede (velvet-finish calf); rare on Birkins.",
+      "texture": "swift",
+      "priceModifier": 1.05
+    },
+    {
+      "id": "veau-grizzly",
+      "name": "Veau Grizzly",
+      "category": "calf",
+      "grain": "Napped (suede-like) calf, often combined with Swift.",
+      "texture": "swift",
+      "priceModifier": 1.0
+    },
+    {
+      "id": "toile-h",
+      "name": "Toile H",
+      "category": "canvas",
+      "grain": "Woven cotton canvas with the H jacquard motif, usually with leather trim.",
+      "texture": "toile",
+      "priceModifier": 0.85,
+      "resaleAdjust": 0.7
+    },
+    {
+      "id": "toile-goeland",
+      "name": "Toile Goéland",
+      "category": "canvas",
+      "grain": "Heavy canvas used on the Birkin Cargo.",
+      "texture": "toile",
+      "priceModifier": 1.55
+    },
+    {
+      "id": "felt-feutre",
+      "name": "Felt (Feutre)",
+      "category": "other",
+      "grain": "Felted wool, leather-trimmed.",
+      "texture": "toile",
+      "priceModifier": 0.95
+    },
+    {
+      "id": "osier-wicker",
+      "name": "Osier (Wicker)",
+      "category": "other",
+      "grain": "Woven wicker used on the Picnic.",
+      "texture": "toile",
+      "priceModifier": 2.14
+    },
+    {
+      "id": "vibrato",
+      "name": "Vibrato",
+      "category": "goat",
+      "grain": "Goat suede panels (with Swift trim).",
+      "texture": "swift",
+      "priceModifier": 1.1
+    },
+    {
+      "id": "porosus-crocodile-shiny",
+      "name": "Porosus Crocodile (Shiny)",
+      "category": "exotic",
+      "grain": "Saltwater crocodile; the smallest, most regular scales, polished to a lisse shine.",
+      "texture": "croc",
+      "priceModifier": 4.92,
+      "finishes": [
+        "shiny"
+      ],
+      "resaleAdjust": 1.0
+    },
+    {
+      "id": "porosus-crocodile-matte",
+      "name": "Porosus Crocodile (Matte)",
+      "category": "exotic",
+      "grain": "Saltwater crocodile; the smallest, most regular scales, left matte.",
+      "texture": "croc",
+      "priceModifier": 4.75,
+      "finishes": [
+        "matte"
+      ],
+      "resaleAdjust": 0.95
+    },
+    {
+      "id": "niloticus-crocodile-shiny",
+      "name": "Niloticus Crocodile (Shiny)",
+      "category": "exotic",
+      "grain": "Nile crocodile; larger scales than porosus, polished to a shine.",
+      "texture": "croc",
+      "priceModifier": 3.7,
+      "finishes": [
+        "shiny"
+      ],
+      "resaleAdjust": 0.95
+    },
+    {
+      "id": "niloticus-crocodile-matte",
+      "name": "Niloticus Crocodile (Matte)",
+      "category": "exotic",
+      "grain": "Nile crocodile; larger scales than porosus, left matte.",
+      "texture": "croc",
+      "priceModifier": 3.55,
+      "finishes": [
+        "matte"
+      ],
+      "resaleAdjust": 0.9
+    },
+    {
+      "id": "alligator-mississippiensis-shiny",
+      "name": "Alligator Mississippiensis (Shiny)",
+      "category": "exotic",
+      "grain": "American alligator; elongated scales without follicle pores, polished to a lisse shine.",
+      "texture": "alligator",
+      "priceModifier": 4.4,
+      "finishes": [
+        "shiny"
+      ],
+      "resaleAdjust": 1.0
+    },
+    {
+      "id": "alligator-mississippiensis-matte",
+      "name": "Alligator Mississippiensis (Matte)",
+      "category": "exotic",
+      "grain": "American alligator; elongated scales without follicle pores, left matte.",
+      "texture": "alligator",
+      "priceModifier": 4.29,
+      "finishes": [
+        "matte"
+      ],
+      "resaleAdjust": 1.0
+    },
+    {
+      "id": "ostrich",
+      "name": "Ostrich",
+      "category": "exotic",
+      "grain": "Autruche; quill-follicle bumps on the central panel.",
+      "texture": "ostrich",
+      "priceModifier": 2.2,
+      "resaleAdjust": 0.8
+    },
+    {
+      "id": "lizard-varanus-niloticus",
+      "name": "Lizard (Varanus Niloticus)",
+      "category": "exotic",
+      "grain": "Nile monitor lizard; small fine scales; small sizes only.",
+      "texture": "lizard",
+      "priceModifier": 2.3,
+      "resaleAdjust": 0.8
+    },
+    {
+      "id": "lizard-varanus-salvator",
+      "name": "Lizard (Varanus Salvator)",
+      "category": "exotic",
+      "grain": "Salvator lizard; distinctive ring-like scale pattern; small sizes only.",
+      "texture": "lizard",
+      "priceModifier": 2.5,
+      "resaleAdjust": 0.85
+    },
+    {
+      "id": "himalaya-niloticus",
+      "name": "Himalaya Niloticus",
+      "category": "exotic",
+      "grain": "Matte Nile crocodile, hand-dyed from smoky grey at the base to white at the top.",
+      "texture": "croc",
+      "priceModifier": 3.6,
+      "finishes": [
+        "matte"
+      ],
+      "resaleAdjust": 6.0
+    }
+  ],
+  "colors": [
+    {
+      "id": "noir",
+      "name": "Noir",
+      "hex": "#141414",
+      "family": "black",
+      "rarity": 1,
+      "priceModifier": 1.1,
+      "confidence": "high"
+    },
+    {
+      "id": "gold",
+      "name": "Gold",
+      "hex": "#A8703C",
+      "family": "brown",
+      "rarity": 1,
+      "priceModifier": 1.12,
+      "confidence": "high"
+    },
+    {
+      "id": "etoupe",
+      "name": "Étoupe",
+      "hex": "#8E8174",
+      "family": "neutral",
+      "rarity": 1,
+      "priceModifier": 1.12,
+      "confidence": "high"
+    },
+    {
+      "id": "etain",
+      "name": "Étain",
+      "hex": "#87837B",
+      "family": "grey",
+      "rarity": 2,
+      "priceModifier": 1.08,
+      "confidence": "high"
+    },
+    {
+      "id": "craie",
+      "name": "Craie",
+      "hex": "#ECE6D8",
+      "family": "white",
+      "rarity": 2,
+      "priceModifier": 1.12,
+      "confidence": "high"
+    },
+    {
+      "id": "nata",
+      "name": "Nata",
+      "hex": "#EFE7D3",
+      "family": "white",
+      "rarity": 2,
+      "priceModifier": 1.1,
+      "confidence": "high"
+    },
+    {
+      "id": "blanc",
+      "name": "Blanc",
+      "hex": "#F5F3EE",
+      "family": "white",
+      "rarity": 3,
+      "priceModifier": 1.05,
+      "confidence": "high"
+    },
+    {
+      "id": "parchemin",
+      "name": "Parchemin",
+      "hex": "#E6DCC4",
+      "family": "white",
+      "rarity": 3,
+      "priceModifier": 1.0,
+      "confidence": "medium"
+    },
+    {
+      "id": "biscuit",
+      "name": "Biscuit",
+      "hex": "#CDAF86",
+      "family": "neutral",
+      "rarity": 2,
+      "priceModifier": 1.08,
+      "confidence": "high",
+      "introduced": 2019,
+      "introducedApprox": true
+    },
+    {
+      "id": "trench",
+      "name": "Trench",
+      "hex": "#C8B898",
+      "family": "neutral",
+      "rarity": 2,
+      "priceModifier": 1.08,
+      "confidence": "high"
+    },
+    {
+      "id": "chai",
+      "name": "Chai",
+      "hex": "#B39C83",
+      "family": "neutral",
+      "rarity": 2,
+      "priceModifier": 1.08,
+      "confidence": "high",
+      "introduced": 2021,
+      "introducedApprox": true
+    },
+    {
+      "id": "beige-de-weimar",
+      "name": "Beige de Weimar",
+      "hex": "#C9C0B1",
+      "family": "neutral",
+      "rarity": 2,
+      "priceModifier": 1.08,
+      "confidence": "high",
+      "introduced": 2021,
+      "introducedApprox": true
+    },
+    {
+      "id": "argile",
+      "name": "Argile",
+      "hex": "#C3AA8B",
+      "family": "neutral",
+      "rarity": 3,
+      "priceModifier": 1.02,
+      "confidence": "medium"
+    },
+    {
+      "id": "sesame",
+      "name": "Sésame",
+      "hex": "#CDB793",
+      "family": "neutral",
+      "rarity": 3,
+      "priceModifier": 1.0,
+      "confidence": "medium"
+    },
+    {
+      "id": "mushroom",
+      "name": "Mushroom",
+      "hex": "#9E8E80",
+      "family": "neutral",
+      "rarity": 3,
+      "priceModifier": 1.0,
+      "confidence": "medium"
+    },
+    {
+      "id": "poussiere",
+      "name": "Poussière",
+      "hex": "#C8B9A8",
+      "family": "neutral",
+      "rarity": 3,
+      "priceModifier": 1.0,
+      "confidence": "medium"
+    },
+    {
+      "id": "gris-perle",
+      "name": "Gris Perle",
+      "hex": "#CDCAC4",
+      "family": "grey",
+      "rarity": 3,
+      "priceModifier": 1.03,
+      "confidence": "high"
+    },
+    {
+      "id": "gris-mouette",
+      "name": "Gris Mouette",
+      "hex": "#BAB8B2",
+      "family": "grey",
+      "rarity": 2,
+      "priceModifier": 1.05,
+      "confidence": "high"
+    },
+    {
+      "id": "gris-tourterelle",
+      "name": "Gris Tourterelle",
+      "hex": "#A69C91",
+      "family": "grey",
+      "rarity": 2,
+      "priceModifier": 1.03,
+      "confidence": "high"
+    },
+    {
+      "id": "gris-asphalte",
+      "name": "Gris Asphalte",
+      "hex": "#6D6D6B",
+      "family": "grey",
+      "rarity": 2,
+      "priceModifier": 1.05,
+      "confidence": "high"
+    },
+    {
+      "id": "gris-meyer",
+      "name": "Gris Meyer",
+      "hex": "#8D8A85",
+      "family": "grey",
+      "rarity": 2,
+      "priceModifier": 1.05,
+      "confidence": "high",
+      "introduced": 2022,
+      "introducedApprox": true
+    },
+    {
+      "id": "gris-agate",
+      "name": "Gris Agate",
+      "hex": "#7E7D79",
+      "family": "grey",
+      "rarity": 3,
+      "priceModifier": 1.0,
+      "confidence": "medium"
+    },
+    {
+      "id": "gris-galet",
+      "name": "Gris Galet",
+      "hex": "#A9A49B",
+      "family": "grey",
+      "rarity": 3,
+      "priceModifier": 1.0,
+      "confidence": "medium"
+    },
+    {
+      "id": "gris-elephant",
+      "name": "Gris Éléphant",
+      "hex": "#8E8A84",
+      "family": "grey",
+      "rarity": 3,
+      "priceModifier": 1.0,
+      "confidence": "medium"
+    },
+    {
+      "id": "beton",
+      "name": "Béton",
+      "hex": "#B4B0A8",
+      "family": "grey",
+      "rarity": 2,
+      "priceModifier": 1.02,
+      "confidence": "high"
+    },
+    {
+      "id": "graphite",
+      "name": "Graphite",
+      "hex": "#4E4F51",
+      "family": "grey",
+      "rarity": 2,
+      "priceModifier": 1.02,
+      "confidence": "high"
+    },
+    {
+      "id": "plomb",
+      "name": "Plomb",
+      "hex": "#5A5D60",
+      "family": "grey",
+      "rarity": 3,
+      "priceModifier": 1.0,
+      "confidence": "medium"
+    },
+    {
+      "id": "ardoise",
+      "name": "Ardoise",
+      "hex": "#4A5157",
+      "family": "grey",
+      "rarity": 3,
+      "priceModifier": 0.98,
+      "confidence": "medium"
+    },
+    {
+      "id": "kraft",
+      "name": "Kraft",
+      "hex": "#A47D53",
+      "family": "brown",
+      "rarity": 3,
+      "priceModifier": 1.0,
+      "confidence": "medium"
+    },
+    {
+      "id": "fauve",
+      "name": "Fauve",
+      "hex": "#B07843",
+      "family": "brown",
+      "rarity": 2,
+      "priceModifier": 1.02,
+      "confidence": "high"
+    },
+    {
+      "id": "caramel",
+      "name": "Caramel",
+      "hex": "#A8652F",
+      "family": "brown",
+      "rarity": 3,
+      "priceModifier": 1.0,
+      "confidence": "high"
+    },
+    {
+      "id": "toffee",
+      "name": "Toffee",
+      "hex": "#9B6B46",
+      "family": "brown",
+      "rarity": 3,
+      "priceModifier": 1.0,
+      "confidence": "medium"
+    },
+    {
+      "id": "alezan",
+      "name": "Alezan",
+      "hex": "#8D4F2B",
+      "family": "brown",
+      "rarity": 3,
+      "priceModifier": 1.0,
+      "confidence": "high"
+    },
+    {
+      "id": "cognac",
+      "name": "Cognac",
+      "hex": "#8A4B27",
+      "family": "brown",
+      "rarity": 3,
+      "priceModifier": 1.0,
+      "confidence": "medium"
+    },
+    {
+      "id": "havane",
+      "name": "Havane",
+      "hex": "#5A3A29",
+      "family": "brown",
+      "rarity": 3,
+      "priceModifier": 0.98,
+      "confidence": "high"
+    },
+    {
+      "id": "ebene",
+      "name": "Ébène",
+      "hex": "#3C2B24",
+      "family": "brown",
+      "rarity": 2,
+      "priceModifier": 0.98,
+      "confidence": "high"
+    },
+    {
+      "id": "chocolat",
+      "name": "Chocolat",
+      "hex": "#4A2E22",
+      "family": "brown",
+      "rarity": 2,
+      "priceModifier": 0.98,
+      "confidence": "high"
+    },
+    {
+      "id": "marron-dinde",
+      "name": "Marron d'Inde",
+      "hex": "#4C3026",
+      "family": "brown",
+      "rarity": 3,
+      "priceModifier": 0.97,
+      "confidence": "high"
+    },
+    {
+      "id": "cuivre",
+      "name": "Cuivre",
+      "hex": "#995A39",
+      "family": "brown",
+      "rarity": 3,
+      "priceModifier": 1.0,
+      "confidence": "high"
+    },
+    {
+      "id": "bronze-dore",
+      "name": "Bronze Doré",
+      "hex": "#8B6A3F",
+      "family": "brown",
+      "rarity": 3,
+      "priceModifier": 1.0,
+      "confidence": "medium"
+    },
+    {
+      "id": "tabac-camel",
+      "name": "Tabac Camel",
+      "hex": "#9B6B40",
+      "family": "brown",
+      "rarity": 3,
+      "priceModifier": 0.98,
+      "confidence": "medium"
+    },
+    {
+      "id": "noisette",
+      "name": "Noisette",
+      "hex": "#8C6544",
+      "family": "brown",
+      "rarity": 3,
+      "priceModifier": 0.98,
+      "confidence": "medium"
+    },
+    {
+      "id": "miel",
+      "name": "Miel",
+      "hex": "#C18E3C",
+      "family": "brown",
+      "rarity": 3,
+      "priceModifier": 1.0,
+      "confidence": "medium"
+    },
+    {
+      "id": "rouge-h",
+      "name": "Rouge H",
+      "hex": "#6C1F1E",
+      "family": "red",
+      "rarity": 2,
+      "priceModifier": 1.05,
+      "confidence": "high"
+    },
+    {
+      "id": "rouge-casaque",
+      "name": "Rouge Casaque",
+      "hex": "#C4122F",
+      "family": "red",
+      "rarity": 2,
+      "priceModifier": 1.08,
+      "confidence": "high"
+    },
+    {
+      "id": "rouge-grenat",
+      "name": "Rouge Grenat",
+      "hex": "#6A1D2A",
+      "family": "red",
+      "rarity": 2,
+      "priceModifier": 1.03,
+      "confidence": "high"
+    },
+    {
+      "id": "rouge-sellier",
+      "name": "Rouge Sellier",
+      "hex": "#9C1C20",
+      "family": "red",
+      "rarity": 2,
+      "priceModifier": 1.05,
+      "confidence": "high"
+    },
+    {
+      "id": "rouge-piment",
+      "name": "Rouge Piment",
+      "hex": "#C41F2B",
+      "family": "red",
+      "rarity": 3,
+      "priceModifier": 1.0,
+      "confidence": "high"
+    },
+    {
+      "id": "rouge-tomate",
+      "name": "Rouge Tomate",
+      "hex": "#D23A2C",
+      "family": "red",
+      "rarity": 3,
+      "priceModifier": 0.98,
+      "confidence": "high"
+    },
+    {
+      "id": "rouge-vif",
+      "name": "Rouge Vif",
+      "hex": "#CE1F30",
+      "family": "red",
+      "rarity": 3,
+      "priceModifier": 1.0,
+      "confidence": "high"
+    },
+    {
+      "id": "rouge-garance",
+      "name": "Rouge Garance",
+      "hex": "#B12434",
+      "family": "red",
+      "rarity": 3,
+      "priceModifier": 1.0,
+      "confidence": "medium"
+    },
+    {
+      "id": "rouge-de-coeur",
+      "name": "Rouge de Cœur",
+      "hex": "#BE0F2E",
+      "family": "red",
+      "rarity": 3,
+      "priceModifier": 1.0,
+      "confidence": "medium"
+    },
+    {
+      "id": "rouge-duchesse",
+      "name": "Rouge Duchesse",
+      "hex": "#8A1C2B",
+      "family": "red",
+      "rarity": 3,
+      "priceModifier": 1.0,
+      "confidence": "medium"
+    },
+    {
+      "id": "rouge-exotique",
+      "name": "Rouge Exotique",
+      "hex": "#B51F2E",
+      "family": "red",
+      "rarity": 3,
+      "priceModifier": 1.0,
+      "confidence": "medium",
+      "exoticOnly": true
+    },
+    {
+      "id": "bordeaux",
+      "name": "Bordeaux",
+      "hex": "#5B1A22",
+      "family": "red",
+      "rarity": 3,
+      "priceModifier": 0.98,
+      "confidence": "high"
+    },
+    {
+      "id": "braise",
+      "name": "Braise",
+      "hex": "#B0222B",
+      "family": "red",
+      "rarity": 3,
+      "priceModifier": 1.05,
+      "confidence": "high",
+      "exoticOnly": true
+    },
+    {
+      "id": "geranium",
+      "name": "Geranium",
+      "hex": "#CF333E",
+      "family": "red",
+      "rarity": 3,
+      "priceModifier": 1.03,
+      "confidence": "medium",
+      "exoticOnly": true
+    },
+    {
+      "id": "sanguine",
+      "name": "Sanguine",
+      "hex": "#BE3A2F",
+      "family": "red",
+      "rarity": 3,
+      "priceModifier": 0.98,
+      "confidence": "medium"
+    },
+    {
+      "id": "brique",
+      "name": "Brique",
+      "hex": "#A24B36",
+      "family": "red",
+      "rarity": 3,
+      "priceModifier": 0.97,
+      "confidence": "medium"
+    },
+    {
+      "id": "framboise",
+      "name": "Framboise",
+      "hex": "#B4213F",
+      "family": "pink",
+      "rarity": 3,
+      "priceModifier": 0.98,
+      "confidence": "medium"
+    },
+    {
+      "id": "rose-sakura",
+      "name": "Rose Sakura",
+      "hex": "#F1CFCB",
+      "family": "pink",
+      "rarity": 3,
+      "priceModifier": 1.15,
+      "confidence": "high"
+    },
+    {
+      "id": "rose-confetti",
+      "name": "Rose Confetti",
+      "hex": "#EFA6B6",
+      "family": "pink",
+      "rarity": 3,
+      "priceModifier": 1.08,
+      "confidence": "high"
+    },
+    {
+      "id": "rose-shocking",
+      "name": "Rose Shocking",
+      "hex": "#E1407A",
+      "family": "pink",
+      "rarity": 3,
+      "priceModifier": 1.03,
+      "confidence": "high"
+    },
+    {
+      "id": "rose-azalee",
+      "name": "Rose Azalée",
+      "hex": "#E2507E",
+      "family": "pink",
+      "rarity": 3,
+      "priceModifier": 1.03,
+      "confidence": "high"
+    },
+    {
+      "id": "rose-jaipur",
+      "name": "Rose Jaipur",
+      "hex": "#DF467E",
+      "family": "pink",
+      "rarity": 3,
+      "priceModifier": 1.02,
+      "confidence": "high"
+    },
+    {
+      "id": "rose-tyrien",
+      "name": "Rose Tyrien",
+      "hex": "#E35B91",
+      "family": "pink",
+      "rarity": 3,
+      "priceModifier": 1.02,
+      "confidence": "high"
+    },
+    {
+      "id": "rose-pourpre",
+      "name": "Rose Pourpre",
+      "hex": "#C23C77",
+      "family": "pink",
+      "rarity": 3,
+      "priceModifier": 1.02,
+      "confidence": "high"
+    },
+    {
+      "id": "rose-lipstick",
+      "name": "Rose Lipstick",
+      "hex": "#D1386A",
+      "family": "pink",
+      "rarity": 3,
+      "priceModifier": 1.02,
+      "confidence": "high"
+    },
+    {
+      "id": "rose-extreme",
+      "name": "Rose Extreme",
+      "hex": "#E64A8B",
+      "family": "pink",
+      "rarity": 3,
+      "priceModifier": 1.02,
+      "confidence": "high"
+    },
+    {
+      "id": "rose-mexico",
+      "name": "Rose Mexico",
+      "hex": "#D8306D",
+      "family": "pink",
+      "rarity": 3,
+      "priceModifier": 1.02,
+      "confidence": "high"
+    },
+    {
+      "id": "rose-dragee",
+      "name": "Rose Dragée",
+      "hex": "#F0C5CA",
+      "family": "pink",
+      "rarity": 3,
+      "priceModifier": 1.08,
+      "confidence": "high"
+    },
+    {
+      "id": "rose-ete",
+      "name": "Rose Été",
+      "hex": "#F3C3C2",
+      "family": "pink",
+      "rarity": 3,
+      "priceModifier": 1.05,
+      "confidence": "medium"
+    },
+    {
+      "id": "rose-quartz",
+      "name": "Rose Quartz",
+      "hex": "#F2CFD2",
+      "family": "pink",
+      "rarity": 3,
+      "priceModifier": 1.06,
+      "confidence": "medium"
+    },
+    {
+      "id": "rose-texas",
+      "name": "Rose Texas",
+      "hex": "#E3648A",
+      "family": "pink",
+      "rarity": 3,
+      "priceModifier": 1.0,
+      "confidence": "medium"
+    },
+    {
+      "id": "rose-bubblegum",
+      "name": "Rose Bubblegum",
+      "hex": "#EE7EA6",
+      "family": "pink",
+      "rarity": 3,
+      "priceModifier": 1.02,
+      "confidence": "high"
+    },
+    {
+      "id": "rose-velours",
+      "name": "Rose Velours",
+      "hex": "#B76B7E",
+      "family": "pink",
+      "rarity": 3,
+      "priceModifier": 1.0,
+      "confidence": "medium"
+    },
+    {
+      "id": "rose-scheherazade",
+      "name": "Rose Scheherazade",
+      "hex": "#C7295C",
+      "family": "pink",
+      "rarity": 4,
+      "priceModifier": 1.12,
+      "confidence": "high",
+      "exoticOnly": true
+    },
+    {
+      "id": "fuchsia",
+      "name": "Fuchsia",
+      "hex": "#D01C6E",
+      "family": "pink",
+      "rarity": 3,
+      "priceModifier": 1.0,
+      "confidence": "medium"
+    },
+    {
+      "id": "bougainvillier",
+      "name": "Bougainvillier",
+      "hex": "#C2185B",
+      "family": "pink",
+      "rarity": 3,
+      "priceModifier": 1.0,
+      "confidence": "medium"
+    },
+    {
+      "id": "mauve-sylvestre",
+      "name": "Mauve Sylvestre",
+      "hex": "#A2628B",
+      "family": "purple",
+      "rarity": 3,
+      "priceModifier": 1.05,
+      "confidence": "high"
+    },
+    {
+      "id": "anemone",
+      "name": "Anémone",
+      "hex": "#7A2C62",
+      "family": "purple",
+      "rarity": 2,
+      "priceModifier": 1.05,
+      "confidence": "high"
+    },
+    {
+      "id": "raisin",
+      "name": "Raisin",
+      "hex": "#4A2C3F",
+      "family": "purple",
+      "rarity": 3,
+      "priceModifier": 1.0,
+      "confidence": "high"
+    },
+    {
+      "id": "ultraviolet",
+      "name": "Ultraviolet",
+      "hex": "#5A3E89",
+      "family": "purple",
+      "rarity": 3,
+      "priceModifier": 1.0,
+      "confidence": "high"
+    },
+    {
+      "id": "crocus",
+      "name": "Crocus",
+      "hex": "#9C6AA7",
+      "family": "purple",
+      "rarity": 3,
+      "priceModifier": 1.0,
+      "confidence": "high"
+    },
+    {
+      "id": "lilac",
+      "name": "Lilac",
+      "hex": "#C5A9D0",
+      "family": "purple",
+      "rarity": 3,
+      "priceModifier": 1.02,
+      "confidence": "medium"
+    },
+    {
+      "id": "iris",
+      "name": "Iris",
+      "hex": "#6E5C99",
+      "family": "purple",
+      "rarity": 3,
+      "priceModifier": 0.98,
+      "confidence": "medium"
+    },
+    {
+      "id": "violet",
+      "name": "Violet",
+      "hex": "#5A2E6B",
+      "family": "purple",
+      "rarity": 3,
+      "priceModifier": 0.98,
+      "confidence": "medium"
+    },
+    {
+      "id": "prune",
+      "name": "Prune",
+      "hex": "#4A2235",
+      "family": "purple",
+      "rarity": 3,
+      "priceModifier": 0.97,
+      "confidence": "medium"
+    },
+    {
+      "id": "cassis",
+      "name": "Cassis",
+      "hex": "#5B1F3C",
+      "family": "purple",
+      "rarity": 3,
+      "priceModifier": 0.98,
+      "confidence": "medium"
+    },
+    {
+      "id": "mauve-pale",
+      "name": "Mauve Pâle",
+      "hex": "#D8C5D5",
+      "family": "purple",
+      "rarity": 3,
+      "priceModifier": 1.03,
+      "confidence": "medium"
+    },
+    {
+      "id": "orange-h",
+      "name": "Orange H",
+      "hex": "#E8641E",
+      "family": "orange",
+      "rarity": 2,
+      "priceModifier": 1.0,
+      "confidence": "high"
+    },
+    {
+      "id": "orange-poppy",
+      "name": "Orange Poppy",
+      "hex": "#EF5A2A",
+      "family": "orange",
+      "rarity": 3,
+      "priceModifier": 1.0,
+      "confidence": "high"
+    },
+    {
+      "id": "feu",
+      "name": "Feu",
+      "hex": "#E6562A",
+      "family": "orange",
+      "rarity": 3,
+      "priceModifier": 1.0,
+      "confidence": "high"
+    },
+    {
+      "id": "capucine",
+      "name": "Capucine",
+      "hex": "#E1552F",
+      "family": "orange",
+      "rarity": 3,
+      "priceModifier": 0.98,
+      "confidence": "high"
+    },
+    {
+      "id": "orange-minium",
+      "name": "Orange Minium",
+      "hex": "#EA5B33",
+      "family": "orange",
+      "rarity": 3,
+      "priceModifier": 0.98,
+      "confidence": "medium"
+    },
+    {
+      "id": "terre-battue",
+      "name": "Terre Battue",
+      "hex": "#AF5C3C",
+      "family": "orange",
+      "rarity": 3,
+      "priceModifier": 1.0,
+      "confidence": "high"
+    },
+    {
+      "id": "abricot",
+      "name": "Abricot",
+      "hex": "#F0A464",
+      "family": "orange",
+      "rarity": 3,
+      "priceModifier": 1.0,
+      "confidence": "medium"
+    },
+    {
+      "id": "potiron",
+      "name": "Potiron",
+      "hex": "#D8732C",
+      "family": "orange",
+      "rarity": 3,
+      "priceModifier": 0.98,
+      "confidence": "medium"
+    },
+    {
+      "id": "jaune-ambre",
+      "name": "Jaune Ambre",
+      "hex": "#E7A83A",
+      "family": "yellow",
+      "rarity": 3,
+      "priceModifier": 1.0,
+      "confidence": "high"
+    },
+    {
+      "id": "jaune-de-naples",
+      "name": "Jaune de Naples",
+      "hex": "#F5DB8A",
+      "family": "yellow",
+      "rarity": 3,
+      "priceModifier": 1.03,
+      "confidence": "high"
+    },
+    {
+      "id": "soleil",
+      "name": "Soleil",
+      "hex": "#F4C419",
+      "family": "yellow",
+      "rarity": 3,
+      "priceModifier": 0.98,
+      "confidence": "high"
+    },
+    {
+      "id": "mimosa",
+      "name": "Mimosa",
+      "hex": "#F6D24A",
+      "family": "yellow",
+      "rarity": 3,
+      "priceModifier": 1.0,
+      "confidence": "high"
+    },
+    {
+      "id": "jaune-poussin",
+      "name": "Jaune Poussin",
+      "hex": "#F3D45A",
+      "family": "yellow",
+      "rarity": 3,
+      "priceModifier": 1.0,
+      "confidence": "medium"
+    },
+    {
+      "id": "curry",
+      "name": "Curry",
+      "hex": "#C89A2E",
+      "family": "yellow",
+      "rarity": 3,
+      "priceModifier": 0.97,
+      "confidence": "medium"
+    },
+    {
+      "id": "jaune-bourgeon",
+      "name": "Jaune Bourgeon",
+      "hex": "#C2C43C",
+      "family": "yellow",
+      "rarity": 3,
+      "priceModifier": 1.0,
+      "confidence": "medium"
+    },
+    {
+      "id": "lime",
+      "name": "Lime",
+      "hex": "#C8D54A",
+      "family": "yellow",
+      "rarity": 3,
+      "priceModifier": 0.98,
+      "confidence": "high"
+    },
+    {
+      "id": "vert-anis",
+      "name": "Vert Anis",
+      "hex": "#B6C64A",
+      "family": "green",
+      "rarity": 3,
+      "priceModifier": 0.98,
+      "confidence": "high"
+    },
+    {
+      "id": "kiwi",
+      "name": "Kiwi",
+      "hex": "#8CB23A",
+      "family": "green",
+      "rarity": 3,
+      "priceModifier": 0.97,
+      "confidence": "medium"
+    },
+    {
+      "id": "vert-criquet",
+      "name": "Vert Criquet",
+      "hex": "#8AB44B",
+      "family": "green",
+      "rarity": 3,
+      "priceModifier": 1.02,
+      "confidence": "high",
+      "introduced": 2018,
+      "introducedApprox": true
+    },
+    {
+      "id": "bambou",
+      "name": "Bambou",
+      "hex": "#4E995A",
+      "family": "green",
+      "rarity": 3,
+      "priceModifier": 1.0,
+      "confidence": "high"
+    },
+    {
+      "id": "vert-comics",
+      "name": "Vert Comics",
+      "hex": "#2CA86A",
+      "family": "green",
+      "rarity": 3,
+      "priceModifier": 1.0,
+      "confidence": "medium"
+    },
+    {
+      "id": "vert-bosphore",
+      "name": "Vert Bosphore",
+      "hex": "#3E8B76",
+      "family": "green",
+      "rarity": 3,
+      "priceModifier": 1.0,
+      "confidence": "medium"
+    },
+    {
+      "id": "vert-jade",
+      "name": "Vert Jade",
+      "hex": "#2C9B7D",
+      "family": "green",
+      "rarity": 3,
+      "priceModifier": 1.0,
+      "confidence": "medium"
+    },
+    {
+      "id": "malachite",
+      "name": "Malachite",
+      "hex": "#0F6A4F",
+      "family": "green",
+      "rarity": 3,
+      "priceModifier": 1.05,
+      "confidence": "high"
+    },
+    {
+      "id": "vert-vertigo",
+      "name": "Vert Vertigo",
+      "hex": "#1E6A59",
+      "family": "green",
+      "rarity": 3,
+      "priceModifier": 1.02,
+      "confidence": "high"
+    },
+    {
+      "id": "vert-titien",
+      "name": "Vert Titien",
+      "hex": "#3A7C66",
+      "family": "green",
+      "rarity": 3,
+      "priceModifier": 1.0,
+      "confidence": "medium"
+    },
+    {
+      "id": "vert-cypres",
+      "name": "Vert Cyprès",
+      "hex": "#2E493A",
+      "family": "green",
+      "rarity": 2,
+      "priceModifier": 1.05,
+      "confidence": "high"
+    },
+    {
+      "id": "vert-fonce",
+      "name": "Vert Fonce",
+      "hex": "#1F392D",
+      "family": "green",
+      "rarity": 3,
+      "priceModifier": 1.0,
+      "confidence": "high"
+    },
+    {
+      "id": "canopee",
+      "name": "Canopee",
+      "hex": "#2E4933",
+      "family": "green",
+      "rarity": 3,
+      "priceModifier": 1.0,
+      "confidence": "medium"
+    },
+    {
+      "id": "vert-rousseau",
+      "name": "Vert Rousseau",
+      "hex": "#4E6D4B",
+      "family": "green",
+      "rarity": 3,
+      "priceModifier": 1.0,
+      "confidence": "medium"
+    },
+    {
+      "id": "vert-olive",
+      "name": "Vert Olive",
+      "hex": "#6B6A3A",
+      "family": "green",
+      "rarity": 3,
+      "priceModifier": 0.98,
+      "confidence": "medium"
+    },
+    {
+      "id": "sauge",
+      "name": "Sauge",
+      "hex": "#9FA78E",
+      "family": "green",
+      "rarity": 3,
+      "priceModifier": 1.03,
+      "confidence": "medium"
+    },
+    {
+      "id": "vert-de-gris",
+      "name": "Vert de Gris",
+      "hex": "#6E8E80",
+      "family": "green",
+      "rarity": 3,
+      "priceModifier": 1.0,
+      "confidence": "medium"
+    },
+    {
+      "id": "vert-amande",
+      "name": "Vert Amande",
+      "hex": "#A7C3A1",
+      "family": "green",
+      "rarity": 3,
+      "priceModifier": 1.05,
+      "confidence": "high"
+    },
+    {
+      "id": "vert-veronese",
+      "name": "Vert Veronese",
+      "hex": "#9CC38A",
+      "family": "green",
+      "rarity": 3,
+      "priceModifier": 1.0,
+      "confidence": "medium"
+    },
+    {
+      "id": "vert-fizz",
+      "name": "Vert Fizz",
+      "hex": "#8ED0A2",
+      "family": "green",
+      "rarity": 3,
+      "priceModifier": 1.0,
+      "confidence": "medium"
+    },
+    {
+      "id": "menthe",
+      "name": "Menthe",
+      "hex": "#A7D4B9",
+      "family": "green",
+      "rarity": 3,
+      "priceModifier": 1.02,
+      "confidence": "medium"
+    },
+    {
+      "id": "bleu-nuit",
+      "name": "Bleu Nuit",
+      "hex": "#1B2236",
+      "family": "blue",
+      "rarity": 2,
+      "priceModifier": 1.05,
+      "confidence": "high"
+    },
+    {
+      "id": "bleu-marine",
+      "name": "Bleu Marine",
+      "hex": "#1B2A49",
+      "family": "blue",
+      "rarity": 2,
+      "priceModifier": 1.02,
+      "confidence": "high"
+    },
+    {
+      "id": "bleu-indigo",
+      "name": "Bleu Indigo",
+      "hex": "#22284A",
+      "family": "blue",
+      "rarity": 2,
+      "priceModifier": 1.02,
+      "confidence": "high"
+    },
+    {
+      "id": "bleu-encre",
+      "name": "Bleu Encre",
+      "hex": "#1F2E4C",
+      "family": "blue",
+      "rarity": 2,
+      "priceModifier": 1.02,
+      "confidence": "high"
+    },
+    {
+      "id": "bleu-obscur",
+      "name": "Bleu Obscur",
+      "hex": "#232B3B",
+      "family": "blue",
+      "rarity": 3,
+      "priceModifier": 1.0,
+      "confidence": "medium"
+    },
+    {
+      "id": "bleu-saphir",
+      "name": "Bleu Saphir",
+      "hex": "#1F3F89",
+      "family": "blue",
+      "rarity": 3,
+      "priceModifier": 1.02,
+      "confidence": "high"
+    },
+    {
+      "id": "bleu-de-malte",
+      "name": "Bleu de Malte",
+      "hex": "#1C3F93",
+      "family": "blue",
+      "rarity": 3,
+      "priceModifier": 1.0,
+      "confidence": "medium"
+    },
+    {
+      "id": "bleu-royal",
+      "name": "Bleu Royal",
+      "hex": "#2746A5",
+      "family": "blue",
+      "rarity": 3,
+      "priceModifier": 1.0,
+      "confidence": "medium"
+    },
+    {
+      "id": "bleu-izmir",
+      "name": "Bleu Izmir",
+      "hex": "#2E3E7D",
+      "family": "blue",
+      "rarity": 3,
+      "priceModifier": 1.0,
+      "confidence": "medium"
+    },
+    {
+      "id": "bleu-electrique",
+      "name": "Bleu Électrique",
+      "hex": "#1F5EBE",
+      "family": "blue",
+      "rarity": 3,
+      "priceModifier": 1.0,
+      "confidence": "high"
+    },
+    {
+      "id": "bleu-cobalt",
+      "name": "Bleu Cobalt",
+      "hex": "#1F4CA7",
+      "family": "blue",
+      "rarity": 3,
+      "priceModifier": 1.0,
+      "confidence": "medium"
+    },
+    {
+      "id": "blue-frida",
+      "name": "Blue Frida",
+      "hex": "#3465AF",
+      "family": "blue",
+      "rarity": 3,
+      "priceModifier": 1.05,
+      "confidence": "high",
+      "introduced": 2022,
+      "introducedApprox": true
+    },
+    {
+      "id": "mykonos",
+      "name": "Mykonos",
+      "hex": "#3B7EC6",
+      "family": "blue",
+      "rarity": 3,
+      "priceModifier": 1.0,
+      "confidence": "high"
+    },
+    {
+      "id": "bleu-zanzibar",
+      "name": "Bleu Zanzibar",
+      "hex": "#1C8AC8",
+      "family": "blue",
+      "rarity": 3,
+      "priceModifier": 1.03,
+      "confidence": "high"
+    },
+    {
+      "id": "bleu-hydra",
+      "name": "Bleu Hydra",
+      "hex": "#3D8EC3",
+      "family": "blue",
+      "rarity": 3,
+      "priceModifier": 1.0,
+      "confidence": "medium"
+    },
+    {
+      "id": "bleu-atoll",
+      "name": "Bleu Atoll",
+      "hex": "#2CA5C8",
+      "family": "blue",
+      "rarity": 3,
+      "priceModifier": 1.0,
+      "confidence": "high"
+    },
+    {
+      "id": "lagon",
+      "name": "Lagon",
+      "hex": "#1FA2B0",
+      "family": "blue",
+      "rarity": 3,
+      "priceModifier": 1.0,
+      "confidence": "medium"
+    },
+    {
+      "id": "turquoise",
+      "name": "Turquoise",
+      "hex": "#3EBFC8",
+      "family": "blue",
+      "rarity": 3,
+      "priceModifier": 1.0,
+      "confidence": "medium"
+    },
+    {
+      "id": "bleu-paon",
+      "name": "Bleu Paon",
+      "hex": "#1D7282",
+      "family": "blue",
+      "rarity": 3,
+      "priceModifier": 1.02,
+      "confidence": "high"
+    },
+    {
+      "id": "bleu-colvert",
+      "name": "Bleu Colvert",
+      "hex": "#1E6373",
+      "family": "blue",
+      "rarity": 3,
+      "priceModifier": 1.0,
+      "confidence": "medium"
+    },
+    {
+      "id": "bleu-jean",
+      "name": "Bleu Jean",
+      "hex": "#6C8EB2",
+      "family": "blue",
+      "rarity": 2,
+      "priceModifier": 1.05,
+      "confidence": "high"
+    },
+    {
+      "id": "bleu-agate",
+      "name": "Bleu Agate",
+      "hex": "#4A6AA2",
+      "family": "blue",
+      "rarity": 3,
+      "priceModifier": 1.0,
+      "confidence": "medium"
+    },
+    {
+      "id": "bleu-thalassa",
+      "name": "Bleu Thalassa",
+      "hex": "#4E7B99",
+      "family": "blue",
+      "rarity": 3,
+      "priceModifier": 1.0,
+      "confidence": "medium"
+    },
+    {
+      "id": "bleu-orage",
+      "name": "Bleu Orage",
+      "hex": "#495969",
+      "family": "blue",
+      "rarity": 3,
+      "priceModifier": 1.0,
+      "confidence": "medium"
+    },
+    {
+      "id": "bleu-du-nord",
+      "name": "Bleu du Nord",
+      "hex": "#5B7E9D",
+      "family": "blue",
+      "rarity": 3,
+      "priceModifier": 1.0,
+      "confidence": "medium"
+    },
+    {
+      "id": "bleu-lin",
+      "name": "Bleu Lin",
+      "hex": "#92A8C2",
+      "family": "blue",
+      "rarity": 3,
+      "priceModifier": 1.02,
+      "confidence": "medium"
+    },
+    {
+      "id": "bleu-brume",
+      "name": "Bleu Brume",
+      "hex": "#A6B7C5",
+      "family": "blue",
+      "rarity": 3,
+      "priceModifier": 1.05,
+      "confidence": "high",
+      "introduced": 2020,
+      "introducedApprox": true
+    },
+    {
+      "id": "celeste",
+      "name": "Céleste",
+      "hex": "#A8C8E5",
+      "family": "blue",
+      "rarity": 3,
+      "priceModifier": 1.05,
+      "confidence": "high"
+    },
+    {
+      "id": "ciel",
+      "name": "Ciel",
+      "hex": "#9FC5E6",
+      "family": "blue",
+      "rarity": 3,
+      "priceModifier": 1.03,
+      "confidence": "medium"
+    },
+    {
+      "id": "bleu-pale",
+      "name": "Bleu Pâle",
+      "hex": "#B8D0E7",
+      "family": "blue",
+      "rarity": 3,
+      "priceModifier": 1.03,
+      "confidence": "medium"
+    },
+    {
+      "id": "bleu-glacier",
+      "name": "Bleu Glacier",
+      "hex": "#C2D6E1",
+      "family": "blue",
+      "rarity": 3,
+      "priceModifier": 1.05,
+      "confidence": "medium"
+    },
+    {
+      "id": "himalaya",
+      "name": "Himalaya",
+      "hex": "#E8E5E0",
+      "family": "white",
+      "rarity": 5,
+      "priceModifier": 1.0,
+      "confidence": "high",
+      "exoticOnly": true
+    }
+  ],
+  "hardware": [
+    {
+      "id": "gold",
+      "name": "Gold-plated (GHW)",
+      "hex": "#C9A55C",
+      "roughness": 0.25,
+      "priceModifier": 1.03,
+      "rarity": 1,
+      "notes": "Most liquid on resale with Gold/Étoupe/Noir."
+    },
+    {
+      "id": "palladium",
+      "name": "Palladium-plated (PHW)",
+      "hex": "#C7C8C6",
+      "roughness": 0.22,
+      "priceModifier": 1.0,
+      "rarity": 1
+    },
+    {
+      "id": "rose-gold",
+      "name": "Rose Gold-plated (RGHW)",
+      "hex": "#D7A68F",
+      "roughness": 0.25,
+      "priceModifier": 1.08,
+      "rarity": 3,
+      "notes": "Mostly on exotics/pinks and select leathers from c.2016."
+    },
+    {
+      "id": "permabrass",
+      "name": "Permabrass",
+      "hex": "#C2A365",
+      "roughness": 0.3,
+      "priceModifier": 1.03,
+      "rarity": 2,
+      "notes": "Introduced c.2019; slightly muted/rosier gold tone."
+    },
+    {
+      "id": "brushed-gold",
+      "name": "Brushed Gold",
+      "hex": "#B89A5E",
+      "roughness": 0.55,
+      "priceModifier": 1.08,
+      "rarity": 3
+    },
+    {
+      "id": "brushed-palladium",
+      "name": "Brushed Palladium",
+      "hex": "#B5B6B4",
+      "roughness": 0.55,
+      "priceModifier": 1.05,
+      "rarity": 3
+    },
+    {
+      "id": "champagne-gold",
+      "name": "Champagne Gold",
+      "hex": "#D6C29A",
+      "roughness": 0.3,
+      "priceModifier": 1.05,
+      "rarity": 3,
+      "notes": "Recent (2020s) pale gold finish; limited documentation, treat as uncertain."
+    },
+    {
+      "id": "ruthenium",
+      "name": "Ruthenium",
+      "hex": "#5B5D60",
+      "roughness": 0.3,
+      "priceModifier": 1.05,
+      "rarity": 4,
+      "notes": "Dark grey metal; seen on some 2000s/2010s pieces; uncommon."
+    },
+    {
+      "id": "so-black",
+      "name": "So Black (black PVD)",
+      "hex": "#1C1C1E",
+      "roughness": 0.35,
+      "priceModifier": 1.5,
+      "rarity": 4,
+      "notes": "Black-coated hardware of the 2010-c.2014 So Black edition; coating can chip."
+    },
+    {
+      "id": "guilloche",
+      "name": "Guilloché (engraved palladium)",
+      "hex": "#C3C4C2",
+      "roughness": 0.45,
+      "priceModifier": 1.1,
+      "rarity": 4,
+      "notes": "Engraved guilloche pattern; limited."
+    },
+    {
+      "id": "lizard-hardware",
+      "name": "Lizard-covered / enamel accent",
+      "hex": "#7A6A5A",
+      "roughness": 0.6,
+      "priceModifier": 1.05,
+      "rarity": 5,
+      "notes": "Rare special finishes; uncertain."
+    },
+    {
+      "id": "bi-metal",
+      "name": "Bi-metal (mixed gold/palladium)",
+      "hex": "#C8B88A",
+      "roughness": 0.3,
+      "priceModifier": 1.05,
+      "rarity": 5,
+      "notes": "Seen via special orders/limited pieces; poorly documented."
+    },
+    {
+      "id": "vintage-brass",
+      "name": "Vintage Brass (pre-2000 gold)",
+      "hex": "#B8964E",
+      "roughness": 0.35,
+      "priceModifier": 0.95,
+      "rarity": 2,
+      "notes": "Early gold-plated brass on 1980s-1990s bags; plating wear typical."
+    },
+    {
+      "id": "diamond-white-gold",
+      "name": "18k White Gold with Diamonds",
+      "hex": "#E4E6E8",
+      "roughness": 0.15,
+      "priceModifier": 3.0,
+      "rarity": 5,
+      "notes": "Diamond Birkin: turn-lock, padlock and key set with diamonds (reported ~245 stones on large sizes; Christie's 2017 Himalaya B30 had 205). Mostly on exotics."
+    },
+    {
+      "id": "diamond-rose-gold",
+      "name": "18k Rose Gold with Diamonds",
+      "hex": "#E8B9A6",
+      "roughness": 0.15,
+      "priceModifier": 3.0,
+      "rarity": 5,
+      "notes": "Rarer rose-gold diamond version."
+    },
+    {
+      "id": "diamond-yellow-gold",
+      "name": "18k Yellow Gold with Diamonds",
+      "hex": "#D9B45A",
+      "roughness": 0.15,
+      "priceModifier": 3.0,
+      "rarity": 5,
+      "notes": "Exists but rarely documented."
+    }
+  ],
+  "stitching": [
+    {
+      "id": "tonal",
+      "name": "Tone-on-tone (ton sur ton)",
+      "hex": null,
+      "description": "Thread matched to leather; the default.",
+      "priceModifier": 1.0
+    },
+    {
+      "id": "blanc",
+      "name": "White contrast (Blanc)",
+      "hex": "#F4F1EA",
+      "description": "Classic white saddle stitch, common on darker leathers and Sellier.",
+      "priceModifier": 1.0
+    },
+    {
+      "id": "beige",
+      "name": "Beige/Natural contrast",
+      "hex": "#D8C7A6",
+      "description": "Natural linen tone.",
+      "priceModifier": 1.0
+    },
+    {
+      "id": "noir",
+      "name": "Black contrast",
+      "hex": "#1A1A1A",
+      "description": "Black thread on light leathers.",
+      "priceModifier": 1.0
+    },
+    {
+      "id": "contrast-color",
+      "name": "Custom contrast colour (HSS)",
+      "hex": null,
+      "description": "Any colour via Horseshoe special order.",
+      "priceModifier": 1.05
+    },
+    {
+      "id": "cargo-contrast",
+      "name": "Cargo/Fray contrast",
+      "hex": "#EDE4CF",
+      "description": "Heavy contrast top-stitching on canvas editions.",
+      "priceModifier": 1.0
+    }
+  ],
+  "patterns": [
+    {
+      "id": "solid",
+      "name": "Solid",
+      "description": "Single colour exterior and matching interior.",
+      "appliesTo": [
+        "all"
+      ]
+    },
+    {
+      "id": "bi-color",
+      "name": "Bi-colour",
+      "description": "Two colours, e.g. body + handles/straps/piping (HSS).",
+      "appliesTo": [
+        "calf",
+        "goat",
+        "exotic"
+      ]
+    },
+    {
+      "id": "tri-color",
+      "name": "Tri-colour",
+      "description": "Three colours (HSS / some limited editions).",
+      "appliesTo": [
+        "calf",
+        "goat"
+      ]
+    },
+    {
+      "id": "verso",
+      "name": "Verso",
+      "description": "Contrast interior colour.",
+      "appliesTo": [
+        "calf",
+        "goat"
+      ]
+    },
+    {
+      "id": "tressage",
+      "name": "Tressage weave",
+      "description": "Woven leather strips.",
+      "appliesTo": [
+        "calf"
+      ]
+    },
+    {
+      "id": "ghillies",
+      "name": "Ghillies perforation",
+      "description": "Brogue-style perforated leather patterns.",
+      "appliesTo": [
+        "calf"
+      ]
+    },
+    {
+      "id": "touch",
+      "name": "Touch",
+      "description": "Calf body with exotic (croc/alligator/lizard) flap and handles.",
+      "appliesTo": [
+        "calf",
+        "exotic"
+      ]
+    },
+    {
+      "id": "shadow",
+      "name": "Shadow emboss",
+      "description": "Hardware and straps embossed in relief rather than applied.",
+      "appliesTo": [
+        "calf"
+      ]
+    },
+    {
+      "id": "casaque",
+      "name": "Casaque colour-block",
+      "description": "Jockey-silk inspired bold blocks.",
+      "appliesTo": [
+        "calf"
+      ]
+    },
+    {
+      "id": "colormatic",
+      "name": "Colormatic",
+      "description": "Multi-colour panels.",
+      "appliesTo": [
+        "calf"
+      ]
+    },
+    {
+      "id": "himalaya-gradient",
+      "name": "Himalaya gradient",
+      "description": "White-to-grey hand-dyed gradient on matte niloticus.",
+      "appliesTo": [
+        "exotic"
+      ]
+    },
+    {
+      "id": "ombre",
+      "name": "Ombré gradient",
+      "description": "Gradient-dyed lizard.",
+      "appliesTo": [
+        "exotic"
+      ]
+    },
+    {
+      "id": "toile-leather",
+      "name": "Toile & leather",
+      "description": "Canvas body with leather trim.",
+      "appliesTo": [
+        "canvas"
+      ]
+    },
+    {
+      "id": "fray-fray",
+      "name": "Fray Fray",
+      "description": "Frayed toile edges.",
+      "appliesTo": [
+        "canvas"
+      ]
+    },
+    {
+      "id": "cargo",
+      "name": "Cargo",
+      "description": "Canvas with exterior pockets and contrast stitching; some Cargo editions carry printed/graphic motifs (details uncertain).",
+      "appliesTo": [
+        "canvas"
+      ]
+    },
+    {
+      "id": "faubourg",
+      "name": "Faubourg facade",
+      "description": "Leather marquetry depicting 24 Faubourg Saint-Honore.",
+      "appliesTo": [
+        "calf"
+      ]
+    },
+    {
+      "id": "picnic-wicker",
+      "name": "Picnic wicker",
+      "description": "Woven osier body.",
+      "appliesTo": [
+        "other"
+      ]
+    },
+    {
+      "id": "cut-out",
+      "name": "Cut-out",
+      "description": "Cut leather revealing contrast underlay.",
+      "appliesTo": [
+        "calf"
+      ]
+    },
+    {
+      "id": "in-and-out",
+      "name": "In-and-Out",
+      "description": "Exposed/inverted construction with outer pockets.",
+      "appliesTo": [
+        "calf"
+      ]
+    },
+    {
+      "id": "croc-scales",
+      "name": "Crocodilian scales",
+      "description": "Rectangular belly-scale grid (porosus smallest/most regular; niloticus larger; alligator without pores).",
+      "appliesTo": [
+        "exotic"
+      ]
+    },
+    {
+      "id": "lizard-scales",
+      "name": "Lizard scales",
+      "description": "Fine small scales; salvator shows ring markings.",
+      "appliesTo": [
+        "exotic"
+      ]
+    },
+    {
+      "id": "ostrich-quills",
+      "name": "Ostrich quill bumps",
+      "description": "Raised follicle pattern.",
+      "appliesTo": [
+        "exotic"
+      ]
+    }
+  ],
+  "stamps": [
+    {
+      "letter": "N",
+      "year": 1984,
+      "shape": "circle"
+    },
+    {
+      "letter": "O",
+      "year": 1985,
+      "shape": "circle"
+    },
+    {
+      "letter": "P",
+      "year": 1986,
+      "shape": "circle"
+    },
+    {
+      "letter": "Q",
+      "year": 1987,
+      "shape": "circle"
+    },
+    {
+      "letter": "R",
+      "year": 1988,
+      "shape": "circle"
+    },
+    {
+      "letter": "S",
+      "year": 1989,
+      "shape": "circle"
+    },
+    {
+      "letter": "T",
+      "year": 1990,
+      "shape": "circle"
+    },
+    {
+      "letter": "U",
+      "year": 1991,
+      "shape": "circle"
+    },
+    {
+      "letter": "V",
+      "year": 1992,
+      "shape": "circle"
+    },
+    {
+      "letter": "W",
+      "year": 1993,
+      "shape": "circle"
+    },
+    {
+      "letter": "X",
+      "year": 1994,
+      "shape": "circle"
+    },
+    {
+      "letter": "Y",
+      "year": 1995,
+      "shape": "circle"
+    },
+    {
+      "letter": "Z",
+      "year": 1996,
+      "shape": "circle"
+    },
+    {
+      "letter": "A",
+      "year": 1997,
+      "shape": "square"
+    },
+    {
+      "letter": "B",
+      "year": 1998,
+      "shape": "square"
+    },
+    {
+      "letter": "C",
+      "year": 1999,
+      "shape": "square"
+    },
+    {
+      "letter": "D",
+      "year": 2000,
+      "shape": "square"
+    },
+    {
+      "letter": "E",
+      "year": 2001,
+      "shape": "square"
+    },
+    {
+      "letter": "F",
+      "year": 2002,
+      "shape": "square"
+    },
+    {
+      "letter": "G",
+      "year": 2003,
+      "shape": "square"
+    },
+    {
+      "letter": "H",
+      "year": 2004,
+      "shape": "square"
+    },
+    {
+      "letter": "I",
+      "year": 2005,
+      "shape": "square"
+    },
+    {
+      "letter": "J",
+      "year": 2006,
+      "shape": "square"
+    },
+    {
+      "letter": "K",
+      "year": 2007,
+      "shape": "square"
+    },
+    {
+      "letter": "L",
+      "year": 2008,
+      "shape": "square"
+    },
+    {
+      "letter": "M",
+      "year": 2009,
+      "shape": "square"
+    },
+    {
+      "letter": "N",
+      "year": 2010,
+      "shape": "square"
+    },
+    {
+      "letter": "O",
+      "year": 2011,
+      "shape": "square"
+    },
+    {
+      "letter": "P",
+      "year": 2012,
+      "shape": "square"
+    },
+    {
+      "letter": "Q",
+      "year": 2013,
+      "shape": "square"
+    },
+    {
+      "letter": "R",
+      "year": 2014,
+      "shape": "square"
+    },
+    {
+      "letter": "T",
+      "year": 2015,
+      "shape": "none"
+    },
+    {
+      "letter": "X",
+      "year": 2016,
+      "shape": "none"
+    },
+    {
+      "letter": "A",
+      "year": 2017,
+      "shape": "none"
+    },
+    {
+      "letter": "C",
+      "year": 2018,
+      "shape": "none"
+    },
+    {
+      "letter": "D",
+      "year": 2019,
+      "shape": "none"
+    },
+    {
+      "letter": "Y",
+      "year": 2020,
+      "shape": "none"
+    },
+    {
+      "letter": "Z",
+      "year": 2021,
+      "shape": "none"
+    },
+    {
+      "letter": "U",
+      "year": 2022,
+      "shape": "none"
+    },
+    {
+      "letter": "B",
+      "year": 2023,
+      "shape": "none"
+    },
+    {
+      "letter": "W",
+      "year": 2024,
+      "shape": "none"
+    },
+    {
+      "letter": "K",
+      "year": 2025,
+      "shape": "none"
+    },
+    {
+      "letter": "G",
+      "year": 2026,
+      "shape": "none",
+      "confidence": "reported"
+    }
+  ],
+  "pricing": {
+    "notes": "Retail = US boutique, Togo/Epsom, GHW/PHW. Estimator: price = sizeRetail * leather.priceModifier * model.priceModifier * hardware.priceModifier * (resale only: size.resaleMultiplier * color.priceModifier * leather.resaleAdjust? * conditionMultiplier * ageFactor * marketFactor). Exotic resale premium vs retail is smaller than calf (often ~0.9-1.3x retail); Himalaya is the exception (resaleAdjust 6.0 on top). Secondary premiums compressed 2023-2026: Bernstein's tracker ~2.6x (2022 peak) -> ~1.7x for B25 (2026 Q3); Birkin/Kelly average 2.2x -> 1.4x.",
+    "currency": "USD",
+    "retailHistory": [
+      {
+        "year": 2016,
+        "birkin25Togo": 9400,
+        "birkin30Togo": 10900,
+        "birkin35Togo": null
+      },
+      {
+        "year": 2019,
+        "birkin25Togo": 9850,
+        "birkin30Togo": 10900,
+        "birkin35Togo": null
+      },
+      {
+        "year": 2020,
+        "birkin25Togo": 9850,
+        "birkin30Togo": 11000,
+        "birkin35Togo": null
+      },
+      {
+        "year": 2021,
+        "birkin25Togo": 9850,
+        "birkin30Togo": 11000,
+        "birkin35Togo": null
+      },
+      {
+        "year": 2022,
+        "birkin25Togo": 10100,
+        "birkin30Togo": 11300,
+        "birkin35Togo": null
+      },
+      {
+        "year": 2023,
+        "birkin25Togo": 10400,
+        "birkin30Togo": 11600,
+        "birkin35Togo": null
+      },
+      {
+        "year": 2024,
+        "birkin25Togo": 11400,
+        "birkin30Togo": 12500,
+        "birkin35Togo": null
+      },
+      {
+        "year": 2025,
+        "birkin25Togo": 12700,
+        "birkin30Togo": 13900,
+        "birkin35Togo": 15100,
+        "note": "Post May-2025 US-only tariff increase; Jan-2025 was B25 $12,100 / B30 $13,300."
+      },
+      {
+        "year": 2026,
+        "birkin25Togo": 13500,
+        "birkin30Togo": 14900,
+        "birkin35Togo": 16300
+      }
+    ],
+    "retailAnchors2026": [
+      {
+        "item": "Birkin 25 Togo/Swift",
+        "usd": 13500
+      },
+      {
+        "item": "Birkin 25 Chèvre",
+        "usd": 14500
+      },
+      {
+        "item": "Birkin 25 Barenia Faubourg",
+        "usd": 15100
+      },
+      {
+        "item": "Birkin 25 Cargo",
+        "usd": 21000
+      },
+      {
+        "item": "Birkin 25 Touch (Togo + shiny croc)",
+        "usd": 25900
+      },
+      {
+        "item": "Birkin 25 Picnic",
+        "usd": 28900
+      },
+      {
+        "item": "Birkin 25 Rock",
+        "usd": 31000
+      },
+      {
+        "item": "Birkin 25 Matte Alligator",
+        "usd": 57900
+      },
+      {
+        "item": "Birkin 25 Shiny Porosus",
+        "usd": 66400
+      },
+      {
+        "item": "Birkin 30 Togo",
+        "usd": 14900
+      },
+      {
+        "item": "Birkin 30 Barenia Faubourg",
+        "usd": 16800
+      },
+      {
+        "item": "Birkin 35 Togo",
+        "usd": 16300
+      },
+      {
+        "item": "Birkin 35 Cargo",
+        "usd": 31400
+      },
+      {
+        "item": "Birkin 40 Togo",
+        "usd": 20300
+      }
+    ],
+    "resaleRanges": [
+      {
+        "category": "Birkin 25 Togo/Epsom, new/pristine",
+        "lowUSD": 22000,
+        "highUSD": 32000
+      },
+      {
+        "category": "Birkin 30 Togo/Epsom, new/pristine",
+        "lowUSD": 19000,
+        "highUSD": 30000
+      },
+      {
+        "category": "Birkin 35 Togo/Epsom, new/pristine",
+        "lowUSD": 15000,
+        "highUSD": 24000
+      },
+      {
+        "category": "Birkin 40 Togo, new/pristine",
+        "lowUSD": 14000,
+        "highUSD": 24000
+      },
+      {
+        "category": "Birkin 30/35 calf, pre-owned good-excellent",
+        "lowUSD": 10000,
+        "highUSD": 18000
+      },
+      {
+        "category": "Vintage (pre-2000) Birkin, calf",
+        "lowUSD": 6000,
+        "highUSD": 15000
+      },
+      {
+        "category": "Toile/canvas Birkin",
+        "lowUSD": 7000,
+        "highUSD": 16000
+      },
+      {
+        "category": "Ostrich Birkin",
+        "lowUSD": 25000,
+        "highUSD": 35000
+      },
+      {
+        "category": "Lizard Birkin 25",
+        "lowUSD": 25000,
+        "highUSD": 45000
+      },
+      {
+        "category": "Croc/Alligator Birkin 25",
+        "lowUSD": 30000,
+        "highUSD": 75000
+      },
+      {
+        "category": "Croc/Alligator Birkin 30/35",
+        "lowUSD": 40000,
+        "highUSD": 100000
+      },
+      {
+        "category": "Birkin Faubourg 20",
+        "lowUSD": 50000,
+        "highUSD": 120000
+      },
+      {
+        "category": "Himalaya Birkin 25/30 (no diamonds)",
+        "lowUSD": 150000,
+        "highUSD": 400000
+      },
+      {
+        "category": "Diamond Himalaya Birkin",
+        "lowUSD": 300000,
+        "highUSD": 500000
+      }
+    ],
+    "recordSales": [
+      {
+        "description": "Jane Birkin's original prototype Birkin (black leather, 1985)",
+        "priceUSD": 10100000,
+        "year": 2025,
+        "house": "Sotheby's Paris",
+        "note": "EUR 7.0M hammer / EUR 8.6M with fees; handbag auction record."
+      },
+      {
+        "description": "Diamond Himalaya Birkin 30 (matte white niloticus, 18k white gold & diamonds)",
+        "priceUSD": 450000,
+        "year": 2022,
+        "house": "Sotheby's",
+        "note": "Sotheby's describes as record >$450k; one Sotheby's page frames it as a private sale."
+      },
+      {
+        "description": "Himalaya Niloticus Crocodile Diamond Birkin 30 (2014, 205 diamonds)",
+        "priceUSD": 380000,
+        "year": 2017,
+        "house": "Christie's Hong Kong",
+        "note": "Reported as HK$2.94M (~$377-380k)."
+      },
+      {
+        "description": "Diamond Birkin 25",
+        "priceUSD": 336000,
+        "year": 2025,
+        "house": "Sotheby's",
+        "note": "Per Sotheby's 2025 page; details unverified."
+      },
+      {
+        "description": "Himalaya Birkin 30 (no diamonds)",
+        "priceUSD": 226180,
+        "year": 2021,
+        "house": "Sotheby's",
+        "note": "Sale 9 July 2021."
+      },
+      {
+        "description": "Himalaya crocodile Birkin with diamond hardware (European record at the time)",
+        "priceUSD": 217144,
+        "year": 2018,
+        "house": "Christie's London",
+        "note": "GBP ~162,500; size reported variously."
+      },
+      {
+        "description": "Himalaya Diamond Birkin 35",
+        "priceUSD": 300168,
+        "year": 2016,
+        "house": "Christie's Hong Kong",
+        "note": "From memory of widely reported 2016 record (HK$2.32M); not re-verified in this session."
+      }
+    ],
+    "conditionMultipliers": {
+      "newInBox": 1.0,
+      "pristine": 0.95,
+      "excellent": 0.82,
+      "veryGood": 0.7,
+      "good": 0.58,
+      "fair": 0.42
+    },
+    "ageDepreciation": {
+      "description": "Relative to a new-in-box price of the same spec. Calf: -3%/yr for years 1-5, then -1%/yr, floor 0.65. Exotics: -2%/yr, floor 0.7. Himalaya / Faubourg / limited editions: no depreciation (collectible). Pre-1990 'early Birkins' with provenance can command a collector premium (manual override).",
+      "calfPerYearEarly": 0.03,
+      "calfPerYearLate": 0.01,
+      "calfEarlyYears": 5,
+      "calfFloor": 0.65,
+      "exoticPerYear": 0.02,
+      "exoticFloor": 0.7,
+      "collectibleIds": [
+        "himalaya",
+        "faubourg",
+        "sac-bijou",
+        "so-black",
+        "shadow",
+        "tressage"
+      ]
+    },
+    "marketFactor": {
+      "peak2022": 1.35,
+      "current2026": 1.0,
+      "note": "Optional macro adjustment if modelling historical dates."
+    },
+    "fullSetAdjust": {
+      "withReceiptBoxDust": 1.0,
+      "missingBoxOrReceipt": 0.95,
+      "bagOnly": 0.9
+    },
+    "extras": {
+      "hssHorseshoeStamp": 1.25,
+      "contrastStitching": 1.0,
+      "scratchedHardwareFilmIntact": 1.02
+    }
+  }
+}

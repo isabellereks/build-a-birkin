@@ -1,26 +1,132 @@
 @import "tailwindcss";
 
+/* Build a Birkin — The Sale Catalogue.
+   Coated stock, ink, a studio seamless, hairlines, and oxblood kept for the hammer. */
+@theme {
+  --color-stock: #f6f3ee;
+  --color-stock-deep: #efebe4;
+  --color-seamless: #e8e5e0;
+  --color-ink: #141211;
+  --color-ink-soft: #4a4542;
+  --color-ink-mute: #6f6862;
+  --color-rule: #d9d3c9;
+  --color-rule-strong: #b9b1a5;
+  --color-oxblood: #7a1f1f;
+
+  --font-display: var(--font-bodoni), "Bodoni 72", Didot, serif;
+  --font-sans: var(--font-hanken), "Helvetica Neue", Helvetica, sans-serif;
+
+  --text-folio: 0.6875rem;
+  --text-folio--line-height: 1rem;
+  --text-fact: 0.8125rem;
+  --text-fact--line-height: 1.25rem;
+
+  --ease-hammer: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --margin: clamp(1.25rem, 3.2vw, 3rem);
+  --gutter: clamp(1rem, 2vw, 2rem);
+  color-scheme: light;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  background: var(--color-stock);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  font-feature-settings: "lnum", "tnum";
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+}
+
+@layer base {
+::selection {
+  background: var(--color-ink);
+  color: var(--color-stock);
+}
+
+:focus-visible {
+  outline: 1px solid var(--color-ink);
+  outline-offset: 3px;
+}
+
+* {
+  scrollbar-color: var(--color-rule-strong) transparent;
+  scrollbar-width: thin;
+}
+
+input,
+button,
+select {
+  font: inherit;
+  color: inherit;
+  caret-color: var(--color-oxblood);
+}
+}
+
+/* Catalogue type voices */
+@utility lot-numeral {
+  font-family: var(--font-display);
+  font-variant-numeric: lining-nums tabular-nums;
+  font-weight: 400;
+  letter-spacing: -0.02em;
+  line-height: 0.86;
+}
+
+@utility catalogue-caps {
+  font-family: var(--font-sans);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  font-weight: 500;
+}
+
+/* Asides and notes: the readable voice. Sans, upright; the serif is kept for display. */
+@utility provenance {
+  font-family: var(--font-sans);
+  font-style: normal;
+  font-weight: 400;
+}
+
+@utility catalogue-link {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.28em;
+  text-decoration-color: var(--color-rule-strong);
+  transition: text-decoration-color 200ms var(--ease-hammer);
+  &:hover {
+    text-decoration-color: var(--color-ink);
+  }
+}
+
+/* A hairline sweep: the one loader. Used while a plate is being drawn. */
+.plate-loader {
+  position: relative;
+}
+.plate-loader::after {
+  content: "";
+  position: absolute;
+  inset-block: 0;
+  left: 0;
+  width: 40%;
+  background: var(--color-ink-soft);
+  animation: plate-sweep 1.4s var(--ease-hammer) infinite;
+}
+@keyframes plate-sweep {
+  from { transform: translateX(-100%); }
+  to { transform: translateX(250%); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
 }
